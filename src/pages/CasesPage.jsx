@@ -426,6 +426,21 @@ export default function Cases() {
       text-transform: uppercase; margin-right: 4px; font-weight: 500;
     }
 
+    /* CASE EM DESTAQUE */
+    .case-destaque {
+      display: grid; gap: 0; margin-bottom: clamp(40px,5vw,64px);
+      background: #080808; color: #fff; border-radius: 16px; overflow: hidden;
+      text-decoration: none; transition: transform .25s, box-shadow .25s;
+    }
+    .case-destaque:hover { transform: translateY(-4px); box-shadow: 0 16px 40px rgba(0,0,0,.18); }
+    .case-destaque img { width: 100%; height: 100%; min-height: 200px; object-fit: cover; object-position: top; }
+    .case-destaque > div { padding: clamp(24px,3vw,44px); display: flex; flex-direction: column; justify-content: center; }
+    .case-destaque-tag { font-size: 13px; font-weight: 700; color: #e0040b; margin-bottom: 12px; }
+    .case-destaque h2 { font-family: 'Bebas Neue', sans-serif; font-size: clamp(32px,3.5vw,48px); line-height: 1; letter-spacing: .5px; margin-bottom: 14px; }
+    .case-destaque p { font-size: 16px; line-height: 1.6; color: #bdbdbd; margin-bottom: 20px; }
+    .case-destaque-link { font-weight: 700; color: #e0040b; }
+    @media (min-width: 900px) { .case-destaque { grid-template-columns: 1.1fr 1fr; } }
+
     @media (max-width: 1024px) { .cases-grid { grid-template-columns: repeat(2,1fr); } }
     @media (max-width: 768px) {
       .cases-header-inner { flex-direction: column; align-items: flex-start; }
@@ -467,6 +482,17 @@ export default function Cases() {
         </div>
 
         <div className="cases-body">
+
+          {/* CASE EM DESTAQUE */}
+          <a className="case-destaque" href="/cases/moreluz/">
+            <img src="/img/cases/moreluzterapia.com.br.webp" alt="" width="800" height="400" loading="lazy" decoding="async" />
+            <div>
+              <span className="case-destaque-tag">Case em destaque · Saúde mental corporativa</span>
+              <h2>MoreLuz: uma marca, dois públicos, uma estrutura</h2>
+              <p>Site com caminhos para empresas e pessoas, 25 artigos, ferramentas de NR-1, LGPD e programa corporativo.</p>
+              <span className="case-destaque-link">Ler a história →</span>
+            </div>
+          </a>
 
           {/* FILTER */}
           <div className="filter-bar">

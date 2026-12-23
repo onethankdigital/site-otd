@@ -21,6 +21,7 @@ export const Pilares = lazyPage(() => import('../components/Pilares'));
 export const Historia = lazyPage(() => import('../components/Historia'));
 export const BlogPage = lazyPage(() => import('./BlogPage'));
 export const CasesPage = lazyPage(() => import('./CasesPage'));
+export const CaseMoreluz = lazyPage(() => import('./CaseMoreluz'));
 export const PrivacidadePage = lazyPage(() => import('./PrivacidadePage'));
 export const TermosPage = lazyPage(() => import('./TermosPage'));
 export const ContatoPage = lazyPage(() => import('./ContatoPage'));
@@ -55,6 +56,7 @@ const exatas = {
   '/servicos/automacao-digital': ServicosAutomacao, '/servicos/automacao': ServicosAutomacao, '/automacoes-inteligentes': ServicosAutomacao,
   '/insights': BlogPage,
   '/cases': CasesPage,
+  '/cases/moreluz': CaseMoreluz,
   '/privacidade': PrivacidadePage,
   '/termos': TermosPage,
   '/contato': ContatoPage,

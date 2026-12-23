@@ -11,7 +11,7 @@ const PuppeteerRenderer = PuppeteerRendererModule.default || PuppeteerRendererMo
 const distDir = './dist';
 // Rotas fixas (páginas, guias e insights próprios) + artigos do blogPosts.js já publicados.
 // ATUALIZAR ROTAS_FIXAS AO ADICIONAR PÁGINAS QUE NÃO SEJAM ARTIGOS DO blogPosts.js
-const ROTAS_FIXAS = 24;
+const ROTAS_FIXAS = 25;
 const EXPECTED_SITEMAP_URLS = ROTAS_FIXAS + getPublishedPosts().length + landings.length;
 
 // O Puppeteer executa o snippet inline do GTM durante o pré-render e grava no HTML
