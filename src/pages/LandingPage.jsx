@@ -9,7 +9,7 @@ const IMAGEM_SERVICO = {
   'google-meu-negocio': { src: '/servico-google-maps', alt: 'Pino da empresa em destaque no mapa do Google' },
   'criacao-de-sites': { src: '/servico-website', alt: 'Site profissional aberto em um notebook' },
   'seo-trafego-organico': { src: '/servico-seo', alt: 'Lupa sobre resultados de busca e gráfico de crescimento' },
-  'automacao-digital': { src: '/servico-automacao', alt: 'Atendimento automatizado no WhatsApp integrado ao CRM' },
+  'automacao-digital': { src: '/servico-automacao-whatsapp', alt: 'Celular com mensagens de clientes no WhatsApp esperando resposta', fundo: '/whatsapp-caos-real.webp' },
 };
 
 // Página de segmento, de cidade ou de serviço + cidade (dados em src/data/landings.js), no mesmo visual das páginas de serviço
@@ -126,6 +126,24 @@ export default function LandingPage({ landing }) {
         @media (min-width: 1024px) {
           .lp-header-grid { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 56px; }
           .lp-header-img { max-width: 440px; justify-self: end; }
+        }
+        /* Imagem como fundo do topo: escurecida onde fica o texto */
+        .lp-header-fundo {
+          background:
+            linear-gradient(180deg, rgba(5,5,5,0) 70%, #050505 100%),
+            linear-gradient(rgba(5,5,5,0.82), rgba(5,5,5,0.82)),
+            var(--fundo) center / cover no-repeat;
+        }
+        @media (min-width: 1024px) {
+          .lp-header-fundo {
+            padding: 120px 0;
+            background:
+              linear-gradient(180deg, rgba(5,5,5,0) 70%, #050505 100%),
+              linear-gradient(90deg, #050505 38%, rgba(5,5,5,0.85) 52%, rgba(5,5,5,0.25) 75%, rgba(5,5,5,0.1) 100%),
+              var(--fundo) 40vw center / auto 100% no-repeat #050505;
+          }
+          .lp-header-fundo .lp-h1 { max-width: 620px; }
+          .lp-header-fundo .lp-intro { max-width: 520px; }
         }
 
         /* DOR */
@@ -571,14 +589,14 @@ export default function LandingPage({ landing }) {
         </Helmet>
 
         {/* HEADER */}
-        <section className="lp-header">
-          <div className={heroImg ? 'lp-container lp-header-grid' : 'lp-container'}>
+        <section className={heroImg?.fundo ? 'lp-header lp-header-fundo' : 'lp-header'} style={heroImg?.fundo ? { '--fundo': `url(${heroImg.fundo})` } : undefined}>
+          <div className={heroImg && !heroImg.fundo ? 'lp-container lp-header-grid' : 'lp-container'}>
             <div>
               <div className="otd-rotulo">{landing.label}</div>
               <h1 className="lp-h1">{landing.h1}</h1>
               <p className="lp-intro">{landing.intro}</p>
             </div>
-            {heroImg && (
+            {heroImg && !heroImg.fundo && (
               <img className="lp-header-img" src={`${heroImg.src}.webp`} alt={heroImg.alt} width="800" height="800" fetchPriority="high" decoding="async" />
             )}
           </div>
