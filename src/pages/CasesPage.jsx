@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import { Helmet } from "react-helmet-async";
 
-const SECTORS = ["Todos", "Jurídico", "Financeiro", "Saúde", "E-commerce", "Educação", "Esporte", "Website"];
+const SECTORS = ["Todos", "Jurídico", "Financeiro", "Saúde", "E-commerce", "Esporte", "Website"];
 
 const CASES = [
   {
@@ -24,18 +24,6 @@ const CASES = [
     sector: "Jurídico",
     url: "https://drlevysilva.com.br",
     domain: "drlevysilva.com.br",
-    pilar: "Website",
-    status: "ativo",
-    color: "#1a1a2e",
-  },
-  {
-    id: 3,
-    name: "Lexior Instituto",
-    responsible: "Marcos Duarte",
-    segment: "Pós-Graduação Jurídica",
-    sector: "Jurídico",
-    url: "http://lexiorinstituto.com.br",
-    domain: "lexiorinstituto.com.br",
     pilar: "Website",
     status: "ativo",
     color: "#1a1a2e",
@@ -174,7 +162,7 @@ const CASES = [
   },
 ];
 
-// Remove duplicates (Lexior appears twice)
+// Remove duplicates
 const UNIQUE_CASES = CASES.filter((c, i, arr) =>
   arr.findIndex(x => x.id === c.id) === i
 );
@@ -184,7 +172,6 @@ const SECTOR_COLORS = {
   Financeiro: "#0d2137",
   Saúde: "#1a0d2e",
   "E-commerce": "#0d1f0d",
-  Educação: "#1f0d0d",
   Esporte: "#1f1200",
   Website: "#0f1a2e",
 };
@@ -194,7 +181,6 @@ const SECTOR_ACCENTS = {
   Financeiro: "#3a9bd5",
   Saúde: "#9b59b6",
   "E-commerce": "#27ae60",
-  Educação: "#e74c3c",
   Esporte: "#e67e22",
   Website: "#D42B2B",
 };
