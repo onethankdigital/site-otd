@@ -30,7 +30,14 @@ Ao fim de cada etapa: `npm run build` + checagem de links e JSON-LD (script `lin
 - [x] 4 páginas, rotas em App.jsx + registry.js + vite.config.js (sitemap/prerender) + EXPECTED_SITEMAP_URLS
 - [x] Links de entrada: página do serviço, /atendimento/<cidade>/, rodapé
 
+## Lote 2 de páginas serviço+cidade (agendado)
+- [x] Textos aprovados (onethank-correcoes-seo/.../paginas-servico-cidade-lote2.md)
+- [x] Agendamento: campo publicaEm em landings.js (página, rodapé, sitemap e links só a partir da data; build diário 08:00)
+- [ ] 30/12/2026: Sites em Santo André + SEO e busca por IA em Santo André
+- [ ] 06/01/2027: Google Meu Negócio em São Bernardo + Automação em São Bernardo
+- [ ] 13/01/2027: Google Meu Negócio em Diadema + Sites em São Caetano
+
 ## Ponto de parada
-- Feito: Etapas 1, 2 e 3 publicadas (23/12). Etapa 4 commitada localmente, sem push: 4 páginas serviço+cidade em src/data/landings.js (SERVICOS_CIDADE, tipo servico-cidade, renderizadas por LandingPage com "secoes"); links no rodapé (coluna Serviço na região), nas páginas /atendimento/ de São Bernardo e São Caetano e nas páginas de serviço (CidadesDoServico).
-- Decisões do Robson (23/12): URLs atuais (/servicos/...); automação em Santo André = /servicos/automacao-digital/santo-andre/; 11 sites ativos (o arquivo dizia 12); nome Robson Sant Ana; LinkedIn br.linkedin.com/company/one-thank-digital.
-- Próximo passo: aprovação da Etapa 4 e publicar. Depois: próximas combinações do arquivo (1 a 2 por semana).
+- Feito: Etapas 1 a 4 publicadas (23/12). Lote 2 (6 páginas) no código, publicação automática nas datas acima.
+- Em cada data: conferir no site que as 2 páginas entraram; Robson pede indexação no Search Console e publica post da cidade no LinkedIn e no perfil do Google.
+- Decisões do Robson (23/12): URLs atuais (/servicos/...); 11 sites ativos; nome Robson Sant Ana; LinkedIn br.linkedin.com/company/one-thank-digital; calendário às quartas.

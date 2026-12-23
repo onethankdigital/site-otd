@@ -179,6 +179,8 @@ const CIDADES = [
     links: [
       { href: "/servicos/criacao-de-sites/", texto: "CRIAÇÃO DE SITES" },
       { href: "/servicos/criacao-de-sites/sao-bernardo-do-campo/", texto: "CRIAÇÃO DE SITES EM SÃO BERNARDO" },
+      { href: "/servicos/google-meu-negocio/sao-bernardo-do-campo/", texto: "GOOGLE MEU NEGÓCIO EM SÃO BERNARDO", publicaEm: "2027-01-06" },
+      { href: "/servicos/automacao-digital/sao-bernardo-do-campo/", texto: "AUTOMAÇÃO NO WHATSAPP EM SÃO BERNARDO", publicaEm: "2027-01-06" },
       { href: "/servicos/google-meu-negocio/", texto: "GOOGLE MEU NEGÓCIO" },
       { href: "/servicos/seo-trafego-organico/", texto: "SEO E TRÁFEGO ORGÂNICO" },
       { href: "/servicos/automacao-digital/", texto: "AUTOMAÇÃO E CRM" }
@@ -227,6 +229,7 @@ const CIDADES = [
     links: [
       { href: "/servicos/google-meu-negocio/", texto: "GOOGLE MEU NEGÓCIO" },
       { href: "/servicos/google-meu-negocio/sao-caetano-do-sul/", texto: "GOOGLE MEU NEGÓCIO EM SÃO CAETANO" },
+      { href: "/servicos/criacao-de-sites/sao-caetano-do-sul/", texto: "CRIAÇÃO DE SITES EM SÃO CAETANO", publicaEm: "2027-01-13" },
       { href: "/servicos/criacao-de-sites/", texto: "CRIAÇÃO DE SITES" },
       { href: "/onehub/", texto: "WHATSAPP OFICIAL COM IA" },
       { href: "/insights/empresa-nao-aparece-google-maps/", texto: "EMPRESA NÃO APARECE NO MAPS?" }
@@ -274,6 +277,7 @@ const CIDADES = [
     },
     links: [
       { href: "/servicos/criacao-de-sites/", texto: "CRIAÇÃO DE SITES" },
+      { href: "/servicos/google-meu-negocio/diadema/", texto: "GOOGLE MEU NEGÓCIO EM DIADEMA", publicaEm: "2027-01-13" },
       { href: "/servicos/seo-trafego-organico/", texto: "SEO E TRÁFEGO ORGÂNICO" },
       { href: "/servicos/automacao-digital/", texto: "AUTOMAÇÃO E CRM" },
       { href: "/insights/concorrente-aparece-antes-no-google/", texto: "CONCORRENTE APARECE ANTES?" }
@@ -604,12 +608,380 @@ const SERVICOS_CIDADE = [
     servicoNome: "Automação no WhatsApp em Santo André",
     cidade: "Santo André"
   }
+,
+  // Lote 2 (paginas-servico-cidade-lote2.md): entram no ar na data de publicaEm (build diário das 08:00)
+  {
+    path: "/servicos/google-meu-negocio/sao-bernardo-do-campo/",
+    tipo: "servico-cidade",
+    publicaEm: "2027-01-06",
+    nomeCurto: "Google Meu Negócio em São Bernardo",
+    rotuloRodape: "Google Meu Negócio em São Bernardo",
+    titulo: "Google Meu Negócio em São Bernardo do Campo | One Thank Digital",
+    descricao: "Em São Bernardo, o mapa mostra quem está perto e bem cuidado. Perfil completo, área de atendimento certa e avaliações com rotina, sem comprar avaliação.",
+    label: "Google Meu Negócio · São Bernardo do Campo",
+    h1: "Google Meu Negócio em São Bernardo do Campo: apareça no bairro onde o cliente está",
+    intro: "Quem mora no Rudge Ramos e procura \"dentista perto de mim\" não atravessa a cidade até o Centro. São Bernardo é grande, e o Google sabe disso: mostra primeiro quem está perto de quem pesquisa e tem o perfil mais bem cuidado. Se o seu perfil só existe, mas não trabalha, o cliente do bairro vizinho escolhe outro.",
+    secoes: [
+      {
+        titulo: "Cidade grande, mapa por bairro",
+        texto: "Do Centro ao Baeta Neves, da Assunção ao Riacho Grande, cada pesquisa olha um raio diferente. Distância você não muda. O que muda é o resto: categoria certa, serviços cadastrados um a um, área de atendimento bem definida para quem vai até o cliente e um perfil ativo, que o Google enxerga como empresa viva."
+      },
+      {
+        titulo: "O que a gente faz no seu perfil",
+        texto: "Categorias, serviços e descrição completos; endereço e pino conferidos; área de atendimento por bairro para quem atende fora; fotos reais; rotina ética de pedidos de avaliação; resposta a todas as avaliações; publicação semanal e relatório mensal com ligações, rotas e cliques."
+      },
+      {
+        titulo: "Para quem é em São Bernardo",
+        texto: "Clínicas, escritórios de contabilidade e advocacia, oficinas, assistências técnicas e prestadores que atendem em casa ou na empresa do cliente. Atendimento online ou presencial a partir de Santo André, cidade vizinha. Você fala com quem executa."
+      },
+      {
+        titulo: "Prazo honesto",
+        texto: "Primeiros resultados entre 4 e 8 semanas de rotina consistente. Sem comprar avaliação, sem filtrar cliente e sem promessa de primeiro lugar."
+      }
+    ],
+    links: [
+      {
+        href: "/servicos/google-meu-negocio/",
+        texto: "GOOGLE MEU NEGÓCIO"
+      },
+      {
+        href: "/atendimento/sao-bernardo-do-campo/",
+        texto: "ATENDIMENTO EM SÃO BERNARDO"
+      },
+      {
+        href: "/guia/google-meu-negocio/",
+        texto: "GUIA DE GOOGLE MEU NEGÓCIO"
+      }
+    ],
+    faqs: [
+      {
+        q: "Atendo na casa do cliente. Preciso mostrar meu endereço?",
+        a: "Não. O perfil pode funcionar com área de atendimento, sem expor o endereço, conforme a regra do Google."
+      },
+      {
+        q: "Tenho duas unidades em São Bernardo. Faço um perfil só?",
+        a: "Um perfil por endereço real que recebe cliente. Cada unidade com seu horário, suas fotos e suas avaliações."
+      },
+      {
+        q: "Quanto tempo leva para aparecer?",
+        a: "Primeiros sinais entre 4 e 8 semanas, com rotina de avaliações e publicações."
+      }
+    ],
+    ctaTexto: "Veja quem aparece no mapa do seu bairro <em>e por quê.</em>",
+    ctaSub: "Diagnóstico gratuito: 20 perguntas, 3 minutos.",
+    servicoNome: "Google Meu Negócio em São Bernardo do Campo",
+    cidade: "São Bernardo do Campo"
+  },
+  {
+    path: "/servicos/google-meu-negocio/diadema/",
+    tipo: "servico-cidade",
+    publicaEm: "2027-01-13",
+    nomeCurto: "Google Meu Negócio em Diadema",
+    rotuloRodape: "Google Meu Negócio em Diadema",
+    titulo: "Google Meu Negócio em Diadema | One Thank Digital",
+    descricao: "Em Diadema, cliente e comprador procuram no mapa antes de ligar. Perfil completo e ativo para oficinas, clínicas, comércio e fornecedores, sem comprar avaliação.",
+    label: "Google Meu Negócio · Diadema",
+    h1: "Google Meu Negócio em Diadema: quem procura no mapa encontra você",
+    intro: "Na Piraporinha, no Eldorado ou no Centro, a cena se repete: alguém precisa de uma oficina, de uma clínica ou de um fornecedor, abre o mapa e liga para o primeiro que parece confiável. Diadema tem muita empresa boa que não aparece. Não por falta de qualidade, mas porque o perfil está incompleto, sem fotos e sem avaliação recente.",
+    secoes: [
+      {
+        titulo: "Não é só para loja de rua",
+        texto: "Fornecedor, prestador industrial e distribuidor que recebe cliente ou retirada também pode ter perfil, e o comprador da região procura assim: serviço e cidade, direto no mapa. Um perfil com serviços cadastrados, fotos da estrutura e horário certo passa confiança antes do primeiro telefonema."
+      },
+      {
+        titulo: "O que a gente faz no seu perfil",
+        texto: "Categoria principal e secundárias corretas; cada serviço com descrição curta; fotos reais da fachada, da equipe e da operação; horário com feriados; rotina de pedidos de avaliação após cada atendimento; resposta a todas as avaliações; publicação semanal e relatório mensal de ligações, rotas e cliques."
+      },
+      {
+        titulo: "Para quem é em Diadema",
+        texto: "Oficinas e serviços automotivos, clínicas e consultórios, comércio de bairro, prestadores e pequenas indústrias que atendem empresas da região. Atendimento online ou presencial a partir de Santo André, a poucos minutos daqui."
+      },
+      {
+        titulo: "Prazo honesto",
+        texto: "Primeiros resultados entre 4 e 8 semanas. Avaliação e atividade são sinais que o Google lê com o tempo. Sem promessa de primeiro lugar."
+      }
+    ],
+    links: [
+      {
+        href: "/servicos/google-meu-negocio/",
+        texto: "GOOGLE MEU NEGÓCIO"
+      },
+      {
+        href: "/atendimento/diadema/",
+        texto: "ATENDIMENTO EM DIADEMA"
+      },
+      {
+        href: "/insights/perfil-google-suspenso-como-recuperar/",
+        texto: "PERFIL DO GOOGLE SUSPENSO"
+      }
+    ],
+    faqs: [
+      {
+        q: "Minha empresa vende para outras empresas. Faz sentido ter perfil?",
+        a: "Faz, se ela recebe cliente ou retirada no endereço. O comprador da região também pesquisa no mapa antes de pedir cotação."
+      },
+      {
+        q: "Meu perfil foi criado por outra pessoa e perdi o acesso. Tem jeito?",
+        a: "Tem. O Google tem um processo para pedir a propriedade do perfil, e a gente conduz esse pedido com você."
+      },
+      {
+        q: "Posso colocar palavras-chave no nome do perfil?",
+        a: "Não. Nome com palavra-chave é um dos motivos mais comuns de suspensão. A relevância vem da categoria, dos serviços e da descrição."
+      }
+    ],
+    ctaTexto: "Descubra por que o cliente de Diadema <em>liga para o concorrente.</em>",
+    ctaSub: "Diagnóstico gratuito: 20 perguntas, 3 minutos.",
+    servicoNome: "Google Meu Negócio em Diadema",
+    cidade: "Diadema"
+  },
+  {
+    path: "/servicos/criacao-de-sites/santo-andre/",
+    tipo: "servico-cidade",
+    publicaEm: "2026-12-30",
+    nomeCurto: "Criação de sites em Santo André",
+    rotuloRodape: "Sites em Santo André",
+    titulo: "Criação de Sites em Santo André | One Thank Digital",
+    descricao: "Site profissional em Santo André, feito por quem atende no Centro da cidade: rápido no celular, com WhatsApp, pronto para Google e IAs. Institucional em 3 semanas.",
+    label: "Criação de sites · Santo André",
+    h1: "Criação de sites em Santo André: feito aqui, por quem você encontra pessoalmente",
+    intro: "O cliente que vai contratar um contador no Bairro Jardim ou um advogado no Centro pesquisa antes. Abre o seu site no celular, entre uma reunião e outra, e decide em segundos se liga ou volta para o Google. Se o site é antigo, lento ou não diz o que você faz, a decisão já foi tomada, e não foi a seu favor.",
+    secoes: [
+      {
+        titulo: "Site é a primeira reunião",
+        texto: "Antes de falar com você, o cliente já leu o seu site. Ele procura três respostas: o que você faz, se faz para alguém como ele e como falar com você. Um site que responde isso rápido, no celular, vale mais do que um site bonito que ninguém entende."
+      },
+      {
+        titulo: "O que você recebe",
+        texto: "Site institucional em 3 semanas, ou até 6 com blog ou área de membros. Domínio, segurança e hospedagem configurados; WhatsApp e formulário; versão celular revisada; nota de velocidade acima de 90 no teste do Google; Search Console configurado; estrutura pronta para o Google e para as IAs, com revisão humana de tudo o que a IA ajuda a produzir."
+      },
+      {
+        titulo: "Escritório na cidade, reunião olho no olho",
+        texto: "A One Thank Digital fica na Rua Monte Casseros, 281, no Centro de Santo André. Você pode acompanhar o projeto por reunião online ou presencial, com quem executa. O nosso próprio site é a prova: nota 97 de velocidade no celular e 100 de SEO no teste do Google."
+      },
+      {
+        titulo: "Para quem é em Santo André",
+        texto: "Escritórios de contabilidade e advocacia, clínicas e consultórios, prestadores e empresas B2B que precisam passar seriedade no primeiro contato. Para advocacia, o conteúdo segue as regras de publicidade da OAB."
+      }
+    ],
+    links: [
+      {
+        href: "/servicos/criacao-de-sites/",
+        texto: "CRIAÇÃO DE SITES"
+      },
+      {
+        href: "/cases/",
+        texto: "PORTFÓLIO"
+      },
+      {
+        href: "/contato/",
+        texto: "CONTATO EM SANTO ANDRÉ"
+      }
+    ],
+    faqs: [
+      {
+        q: "Vocês fazem reunião presencial em Santo André?",
+        a: "Sim. O escritório fica no Centro, e as reuniões são agendadas. O acompanhamento do dia a dia também pode ser online ou pelo WhatsApp."
+      },
+      {
+        q: "Meu site é antigo. Dá para aproveitar o domínio e o conteúdo?",
+        a: "Sim. O domínio continua o mesmo, e o conteúdo que funciona é reaproveitado, com os endereços antigos redirecionados para não perder o que o Google já conhece."
+      },
+      {
+        q: "Em quanto tempo fica pronto?",
+        a: "Institucional em 3 semanas; com blog ou área de membros, até 6 semanas."
+      }
+    ],
+    ctaTexto: "Descubra se o seu site está <em>ganhando ou perdendo clientes.</em>",
+    ctaSub: "Diagnóstico gratuito: 20 perguntas, 3 minutos.",
+    servicoNome: "Criação de sites em Santo André",
+    cidade: "Santo André"
+  },
+  {
+    path: "/servicos/criacao-de-sites/sao-caetano-do-sul/",
+    tipo: "servico-cidade",
+    publicaEm: "2027-01-13",
+    nomeCurto: "Criação de sites em São Caetano",
+    rotuloRodape: "Sites em São Caetano do Sul",
+    titulo: "Criação de Sites em São Caetano do Sul | One Thank Digital",
+    descricao: "Em São Caetano, o cliente lê a avaliação e depois abre o site. Site rápido, claro e ligado ao seu perfil do Google, para confirmar a confiança. Institucional em 3 semanas.",
+    label: "Criação de sites · São Caetano do Sul",
+    h1: "Criação de sites em São Caetano do Sul: o site que confirma o que a avaliação promete",
+    intro: "Em São Caetano, a escolha começa no mapa e termina no site. A paciente vê a clínica bem avaliada no Santa Paula, toca em \"site\" e procura especialidades, convênios e como agendar. Se a página demora, está desatualizada ou não tem essas respostas, a nota boa não basta: ela volta e toca no próximo.",
+    secoes: [
+      {
+        titulo: "Avaliação traz, site convence",
+        texto: "O perfil do Google traz a visita. O site fecha a confiança: mostra quem atende, o que faz, como funciona e como marcar. Os dois precisam dizer a mesma coisa, com o mesmo endereço, horário e telefone. Informação diferente entre site e perfil confunde o cliente e o Google."
+      },
+      {
+        titulo: "O que você recebe",
+        texto: "Site institucional em 3 semanas, ou até 6 com blog ou área de membros. Página para cada serviço ou especialidade, botão de WhatsApp e agendamento, versão celular revisada, nota de velocidade acima de 90 no teste do Google, Search Console configurado e dados organizados para o Google e para as IAs."
+      },
+      {
+        titulo: "Para quem é em São Caetano",
+        texto: "Clínicas e consultórios, escritórios de contabilidade e advocacia, estúdios e prestadores de serviço que atendem um público que pesquisa, compara e lê antes de decidir. Atendimento online ou presencial a partir de Santo André, cidade vizinha."
+      }
+    ],
+    links: [
+      {
+        href: "/servicos/criacao-de-sites/",
+        texto: "CRIAÇÃO DE SITES"
+      },
+      {
+        href: "/atendimento/sao-caetano-do-sul/",
+        texto: "ATENDIMENTO EM SÃO CAETANO"
+      },
+      {
+        href: "/cases/",
+        texto: "PORTFÓLIO"
+      }
+    ],
+    faqs: [
+      {
+        q: "Já tenho um perfil bem avaliado. Preciso de site?",
+        a: "O perfil mostra que você é bem avaliado; o site mostra por quê. É nele que o cliente confere serviços, equipe e forma de agendar, e é ele que o Google e as IAs usam para entender o que você faz."
+      },
+      {
+        q: "O site pode ter agendamento online?",
+        a: "Pode: botão de WhatsApp, formulário ou link para a agenda que você já usa."
+      },
+      {
+        q: "Em quanto tempo fica pronto?",
+        a: "Institucional em 3 semanas; com blog ou área de membros, até 6 semanas."
+      }
+    ],
+    ctaTexto: "Veja se o seu site confirma <em>ou derruba a sua boa avaliação.</em>",
+    ctaSub: "Diagnóstico gratuito: 20 perguntas, 3 minutos.",
+    servicoNome: "Criação de sites em São Caetano do Sul",
+    cidade: "São Caetano do Sul"
+  },
+  {
+    path: "/servicos/automacao-digital/sao-bernardo-do-campo/",
+    tipo: "servico-cidade",
+    publicaEm: "2027-01-06",
+    nomeCurto: "Automação no WhatsApp em São Bernardo",
+    rotuloRodape: "Automação no WhatsApp em São Bernardo",
+    titulo: "Automação no WhatsApp em São Bernardo do Campo | One Thank Digital",
+    descricao: "Pedido de cotação no WhatsApp não pode esperar o vendedor voltar. IA na API oficial da Meta responde, organiza no CRM e passa para a equipe com o histórico.",
+    label: "Automação no WhatsApp · São Bernardo do Campo",
+    h1: "Automação no WhatsApp em São Bernardo do Campo: nenhuma cotação esquecida no celular",
+    intro: "7h10 em São Bernardo: o comprador de uma indústria manda \"Vocês fazem essa peça? Preciso de orçamento até amanhã\". O vendedor só vê às 10h, entre outras quarenta mensagens. Quando responde, o comprador já recebeu duas propostas. Em B2B, quem organiza o pedido primeiro sai na frente.",
+    secoes: [
+      {
+        titulo: "Cada pedido vira oportunidade no CRM",
+        texto: "Agente de IA na API oficial da Meta recebe a mensagem, entende o pedido, coleta os dados da cotação e registra no CRM com o resumo da conversa. A equipe comercial abre o painel e vê cada oportunidade na etapa certa, com responsável e próximo passo. Nada fica perdido no celular de um vendedor."
+      },
+      {
+        titulo: "A IA organiza, a equipe vende",
+        texto: "A IA não passa preço, não negocia e não promete prazo de entrega. Ela faz o primeiro atendimento, junta as informações e chama a pessoa certa. Quando a conversa precisa de gente, gente assume, com todo o histórico na tela."
+      },
+      {
+        titulo: "Para quem é em São Bernardo",
+        texto: "Indústrias, distribuidores e fornecedores que recebem pedidos de cotação pelo WhatsApp, além de escritórios e clínicas com muito contato fora do horário. Implantação em 2 a 4 semanas, com treinamento da equipe. Custo de terceiros explicado antes: a Meta cobra por modelos aprovados, e responder dentro de 24 horas não tem cobrança da Meta."
+      }
+    ],
+    links: [
+      {
+        href: "/servicos/automacao-digital/",
+        texto: "AUTOMAÇÃO E CRM"
+      },
+      {
+        href: "/atendimento/sao-bernardo-do-campo/",
+        texto: "ATENDIMENTO EM SÃO BERNARDO"
+      },
+      {
+        href: "/onehub/",
+        texto: "ONEHUB"
+      }
+    ],
+    faqs: [
+      {
+        q: "Vários vendedores podem atender no mesmo número?",
+        a: "Sim. O atendimento roda no número oficial da empresa, e cada conversa vai para o responsável certo, com histórico."
+      },
+      {
+        q: "A IA consegue mandar orçamento?",
+        a: "Não. Ela coleta os dados do pedido e passa para a equipe montar a proposta. Preço e negociação ficam com quem vende."
+      },
+      {
+        q: "Em quanto tempo implanta?",
+        a: "De 2 a 4 semanas, incluindo canais, CRM e treinamento."
+      }
+    ],
+    ctaTexto: "Descubra quantas cotações sua empresa <em>perde por demora.</em>",
+    ctaSub: "Diagnóstico gratuito: 20 perguntas, 3 minutos.",
+    servicoNome: "Automação no WhatsApp em São Bernardo do Campo",
+    cidade: "São Bernardo do Campo"
+  },
+  {
+    path: "/servicos/seo-trafego-organico/santo-andre/",
+    tipo: "servico-cidade",
+    publicaEm: "2026-12-30",
+    nomeCurto: "SEO e busca por IA em Santo André",
+    rotuloRodape: "SEO e busca por IA em Santo André",
+    titulo: "SEO e busca por IA em Santo André | One Thank Digital",
+    descricao: "Apareça no Google e nas respostas do ChatGPT, Gemini e Perplexity quando procuram seu serviço em Santo André, sem depender de anúncio. Primeiros sinais em 60 a 90 dias.",
+    label: "SEO e busca por IA · Santo André",
+    h1: "SEO e busca por IA em Santo André: seja a empresa que o Google e a IA indicam",
+    intro: "\"Qual escritório de contabilidade em Santo André atende empresa de serviço?\" Essa pergunta hoje vai para o Google e também para o ChatGPT. A resposta cita poucas empresas, com nome e motivo. Se o seu site não dá à IA o que ela precisa para entender você, ela indica o concorrente, mesmo que você seja melhor.",
+    secoes: [
+      {
+        titulo: "Anúncio é aluguel, SEO é imóvel próprio",
+        texto: "Quando o anúncio para, a visita para junto. Uma página bem posicionada continua trazendo cliente mês após mês. Para quem depende de busca \"serviço + Santo André\", o orgânico é o canal que não some no dia seguinte ao último pagamento."
+      },
+      {
+        titulo: "O que faz a IA citar uma empresa",
+        texto: "Páginas que respondem perguntas reais do cliente de forma direta, dados da empresa organizados para o Google e as IAs lerem, e as mesmas informações no site, no perfil do Google e nas redes. É o que a gente monta: base técnica corrigida, páginas para as buscas certas do seu segmento e relatório mensal com a evolução."
+      },
+      {
+        titulo: "Para quem é em Santo André",
+        texto: "Escritórios de contabilidade e advocacia, clínicas e empresas B2B da cidade que querem ser encontrados por quem pesquisa com calma e decide com base no que lê. Atendimento online ou presencial, no nosso escritório do Centro."
+      },
+      {
+        titulo: "Prazo honesto",
+        texto: "Primeiros sinais entre 60 e 90 dias. Resultado consistente entre 4 e 6 meses de trabalho contínuo. Ninguém sério garante primeiro lugar: o que a gente garante é o trabalho e a transparência mês a mês."
+      }
+    ],
+    links: [
+      {
+        href: "/servicos/seo-trafego-organico/",
+        texto: "SEO E BUSCA POR IA"
+      },
+      {
+        href: "/insights/como-aparecer-no-chatgpt-e-na-ia-do-google/",
+        texto: "COMO APARECER NO CHATGPT"
+      },
+      {
+        href: "/guia/seo-trafego-organico/",
+        texto: "GUIA DE SEO"
+      }
+    ],
+    faqs: [
+      {
+        q: "SEO ainda vale a pena com a IA respondendo tudo?",
+        a: "Vale mais. A IA monta a resposta a partir de sites que ela consegue ler e confiar. Sem SEO, sua empresa não entra na conta."
+      },
+      {
+        q: "Preciso escrever artigos toda semana?",
+        a: "Não necessariamente. Primeiro vêm as páginas de serviço certas e a base técnica. Conteúdo entra para responder as dúvidas que o seu cliente pesquisa."
+      },
+      {
+        q: "Vocês garantem primeiro lugar?",
+        a: "Não. Quem decide a ordem é o Google. A gente garante o trabalho que leva até lá e o relatório mensal com as posições."
+      }
+    ],
+    ctaTexto: "Descubra se a sua empresa aparece <em>quando perguntam por ela.</em>",
+    ctaSub: "Diagnóstico gratuito: 20 perguntas, 3 minutos.",
+    servicoNome: "SEO e busca por IA em Santo André",
+    cidade: "Santo André"
+  }
 ];
 
-export const landings = [...SEGMENTOS, ...CIDADES, ...SERVICOS_CIDADE];
+// Página com publicaEm só existe (rota, sitemap, rodapé, links) a partir dessa data
+const publicada = (l) => !l.publicaEm || l.publicaEm <= new Date().toISOString().slice(0, 10);
+export const landings = [...SEGMENTOS, ...CIDADES, ...SERVICOS_CIDADE].filter(publicada);
 export const segmentos = SEGMENTOS;
 export const cidades = CIDADES;
-export const servicosCidade = SERVICOS_CIDADE;
+export const servicosCidade = SERVICOS_CIDADE.filter(publicada);
 
 export const getLanding = (pathname) => {
   const p = pathname.endsWith("/") ? pathname : pathname + "/";
