@@ -23,6 +23,7 @@ export const BlogPage = lazyPage(() => import('./BlogPage'));
 export const CasesPage = lazyPage(() => import('./CasesPage'));
 export const PrivacidadePage = lazyPage(() => import('./PrivacidadePage'));
 export const TermosPage = lazyPage(() => import('./TermosPage'));
+export const ContatoPage = lazyPage(() => import('./ContatoPage'));
 export const BlogPostPage = lazyPage(() => import('./BlogPostPage'));
 export const ServicosGMN = lazyPage(() => import('./ServicosGMN'));
 export const ServicosSite = lazyPage(() => import('./ServicosSite'));
@@ -56,6 +57,7 @@ const exatas = {
   '/cases': CasesPage,
   '/privacidade': PrivacidadePage,
   '/termos': TermosPage,
+  '/contato': ContatoPage,
   '/agencias': AgenciasPage,
   '/links': LinksPage,
   '/onehub': OneHub,

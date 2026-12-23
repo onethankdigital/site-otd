@@ -59,6 +59,7 @@ const sitemapPaths = [
   '/agencias/',
   '/privacidade/',
   '/termos/',
+  '/contato/',
   '/onehub/'
 ]
 
@@ -95,6 +96,7 @@ const prerenderPaths = [
   '/agencias/',
   '/privacidade/',
   '/termos/',
+  '/contato/',
   '/onehub/',
   // Link da bio do Instagram: pré-renderizada, mas fora do sitemap (noindex)
   '/links/'

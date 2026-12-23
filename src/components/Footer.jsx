@@ -124,7 +124,7 @@ export default function Footer({ onOpenQuiz, onOpenPilares, onOpenHistoria }) {
     { label: "Cases", href: "/cases/", onClick: (e) => { e.preventDefault(); navigateTo("/cases"); } },
     { label: "Insights", href: "/insights/", onClick: (e) => { e.preventDefault(); navigateTo("/insights"); } },
     { label: "Guias", href: "/guia/", onClick: (e) => { e.preventDefault(); navigateTo("/guia"); } },
-    { label: "Contato", href: "mailto:contato@onethank.com.br" },
+    { label: "Contato", href: "/contato/", onClick: (e) => { e.preventDefault(); navigateTo("/contato"); } },
   ];
 
   const socials = [

@@ -10,7 +10,7 @@ import WhatsAppButton from './components/WhatsAppButton';
 
 // Páginas secundárias: carregadas sob demanda (ver src/pages/registry.js)
 import {
-  Quiz, Pilares, Historia, BlogPage, CasesPage, PrivacidadePage, TermosPage, BlogPostPage,
+  Quiz, Pilares, Historia, BlogPage, CasesPage, PrivacidadePage, TermosPage, ContatoPage, BlogPostPage,
   ServicosGMN, ServicosSite, ServicosSEO, ServicosAutomacao, GoogleMeuNegocio,
   InsightWhatsAppCRM, InsightAutomacaoProcessos, InsightAutomacaoComercial,
   PillarAutomacaoDigital, PillarGoogleMeuNegocio, PillarDesenvolvimentoWeb, PillarSEOTrafego,
@@ -258,6 +258,18 @@ function App() {
         <CookieBanner />
         <div className="noise-overlay"></div>
           <CasesPage />
+        <WhatsAppButton />
+      </div>
+    );
+  }
+
+  if (currentPath === '/contato' || currentPath === '/contato/') {
+    return (
+      <div ref={appRef} className="relative w-full bg-background min-h-screen text-primary overflow-x-hidden">
+        <CustomCursor />
+        <CookieBanner />
+        <div className="noise-overlay"></div>
+          <ContatoPage />
         <WhatsAppButton />
       </div>
     );
