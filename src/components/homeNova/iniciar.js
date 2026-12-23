@@ -7,23 +7,6 @@ export default function iniciarHome(acoes = {}) {
   const _io = (o) => { _obs.push(o); return o; };
 
 (function(){
-  var bt=[].slice.call(document.querySelectorAll('#chaves .chave')),pts=[].slice.call(document.querySelectorAll('#ptEu i')),
-      n=document.getElementById('nEu'),v=document.getElementById('vered');
-  var msg=['O cliente procura, não encontra a sua empresa em nenhum caminho e fecha com o concorrente.',
-           'Em 1 caminho o cliente chega até você. Nos outros 3, quem aparece é o concorrente.',
-           'Em 2 caminhos o cliente chega até você. Nos outros 2, quem aparece é o concorrente.',
-           'Em 3 caminhos o cliente chega até você. Falta 1 para a sua estrutura cobrir o caminho todo.',
-           'O cliente chega até você em todos os caminhos. Aqui a decisão deixa de depender da sorte.'];
-  function atualiza(){
-    var c=0;bt.forEach(function(b,i){var on=b.getAttribute('aria-pressed')==='true';if(on)c++;pts[i].classList.toggle('on',on)});
-    n.textContent=c+' de 4 caminhos';v.textContent=msg[c];
-  }
-  bt.forEach(function(b){b.addEventListener('click',function(){b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')==='true'?'false':'true');atualiza()})});
-  atualiza();
-})();
-
-
-(function(){
   var itens=[].slice.call(document.querySelectorAll('#posic .mv')),blocoB=document.getElementById('blocoB'),
       sec=document.getElementById('posic'),enche=document.getElementById('enche'),trilho=document.getElementById('trilho');
   if(!('IntersectionObserver' in window)){itens.forEach(function(e){e.classList.add('ativo')});blocoB.classList.add('ativo-b');return}
@@ -64,6 +47,15 @@ export default function iniciarHome(acoes = {}) {
   // botões que abrem as janelas do site (diagnóstico, pilares, história)
   const raiz = document.querySelector('.homepg');
   _on(raiz, 'click', (e) => {
+    // medição (Tag Manager): qual serviço foi clicado e de qual bloco; WhatsApp usa o mesmo evento do botão flutuante
+    const s = e.target.closest('[data-servico]');
+    const w = e.target.closest('[data-wa]');
+    if (s || w) {
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push(s
+        ? { event: 'click_servico', servico: s.dataset.servico, bloco: s.dataset.bloco, page_path: location.pathname }
+        : { event: 'click_whatsapp', local: w.dataset.wa, page_path: location.pathname });
+    }
     const a = e.target.closest('[data-acao]');
     if (!a || !acoes[a.dataset.acao]) return;
     e.preventDefault();
