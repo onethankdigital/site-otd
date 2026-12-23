@@ -42,6 +42,8 @@ export default function Footer({ onOpenQuiz, onOpenPilares, onOpenHistoria }) {
     .fg-areas .flinks { gap: 14px; }
     .fg-areas .flinks a { font-size: clamp(15px, 1.15vw, 18px); color: #888; }
     .fg-areas .flinks a:hover { color: #fff; }
+    .fg-areas .fl-cidade { font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase; color: #a0a0a0; font-weight: 600; margin-top: 8px; }
+    .fg-areas .fl-cidade:first-child { margin-top: 0; }
     .fbot { border-top: 1px solid #111; padding: 28px 0 36px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
     .fstat { display: flex; align-items: center; gap: 8px; font-size: 13px; color: #888; letter-spacing: 2px; text-transform: uppercase; }
     .fdot { width: 8px; height: 8px; border-radius: 50%; background: #22c55e; animation: blink 2s infinite; flex-shrink: 0; }
@@ -112,6 +114,14 @@ export default function Footer({ onOpenQuiz, onOpenPilares, onOpenHistoria }) {
     { label: "OneHub CRM", href: "/onehub/", onClick: (e) => { e.preventDefault(); navigateTo("/onehub/"); } },
   ];
 
+  // Páginas de serviço + cidade agrupadas por cidade: nome da cidade e, abaixo, o serviço
+  const SERVICO_CURTO = { "google-meu-negocio": "Google Meu Negócio", "criacao-de-sites": "Criação de sites", "seo-trafego-organico": "SEO e busca por IA", "automacao-digital": "Automação no WhatsApp" };
+  const ORDEM = Object.keys(SERVICO_CURTO);
+  const porCidade = [...new Set(servicosCidade.map((l) => l.cidade))].flatMap((cidade) => [
+    { path: `cidade-${cidade}`, cabecalho: cidade },
+    ...servicosCidade.filter((l) => l.cidade === cidade).sort((x, y) => ORDEM.indexOf(x.path.split("/")[2]) - ORDEM.indexOf(y.path.split("/")[2])).map((l) => ({ ...l, nomeCurto: SERVICO_CURTO[l.path.split("/")[2]] })),
+  ]);
+
   // Segunda linha do rodapé: segmentos e regiões atendidas, alinhados às colunas de cima
   const areas = [
     { titulo: "Segmentos", itens: segmentos },
@@ -119,7 +129,7 @@ export default function Footer({ onOpenQuiz, onOpenPilares, onOpenHistoria }) {
       titulo: regiao,
       itens: cidades.filter((c) => c.regiao === regiao),
     })),
-    { titulo: "Serviço na região", itens: servicosCidade.map((l) => ({ ...l, nomeCurto: l.rotuloRodape })) },
+    { titulo: "Serviços por cidade", itens: porCidade },
   ];
 
   const contentLinks = [
@@ -242,7 +252,9 @@ export default function Footer({ onOpenQuiz, onOpenPilares, onOpenHistoria }) {
               <div key={a.titulo}>
                 <div className="fc-title">{a.titulo}</div>
                 <ul className="flinks">
-                  {a.itens.map((l) => (
+                  {a.itens.map((l) => l.cabecalho ? (
+                    <li key={l.path} className="fl-cidade">{l.cabecalho}</li>
+                  ) : (
                     <li key={l.path}>
                       <a href={l.path}>
                         <span className="farr">→</span>
