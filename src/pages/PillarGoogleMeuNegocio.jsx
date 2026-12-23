@@ -3,6 +3,7 @@ import { Helmet } from 'react-helmet-async';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import Faq from '../components/Faq';
+import { AutorTopo, AutorFim, AUTOR_SCHEMA, PUBLISHER_SCHEMA } from '../components/AutorArtigo';
 
 export default function PillarGoogleMeuNegocio() {
   const [openFaq, setOpenFaq] = useState(null);
@@ -57,19 +58,8 @@ export default function PillarGoogleMeuNegocio() {
       "@type": "Article",
       "headline": "SEO Local & Google Meu Negócio: Domínio no Google Maps (Guia Prático B2B)",
       "description": "O manual técnico definitivo para estruturar o NAP semântico, conquistar avaliações 5 estrelas em escala e posicionar sua empresa entre os 3 primeiros resultados do Google Maps (Local Pack).",
-      "author": {
-        "@type": "Organization",
-        "name": "One Thank Digital",
-        "url": "https://onethank.com.br/"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "One Thank Digital",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://onethank.com.br/logo.svg"
-        }
-      },
+      "author": AUTOR_SCHEMA,
+      "publisher": PUBLISHER_SCHEMA,
       "datePublished": "2026-07-08",
       "dateModified": "2026-10-22",
       "mainEntityOfPage": "https://onethank.com.br/guia/google-meu-negocio/"
@@ -512,6 +502,7 @@ export default function PillarGoogleMeuNegocio() {
               <span>Nível: <strong>Intermediário / Executivo</strong></span>
               <span>Atualização: <strong>Outubro/2026</strong></span>
             </div>
+            <AutorTopo publicado="2026-07-08" atualizado="2026-10-22" />
           </div>
         </section>
 
@@ -686,6 +677,8 @@ export default function PillarGoogleMeuNegocio() {
           </section>
 
           <Faq itens={FAQS} bloco titulo="O que você ainda pergunta sobre" destaque="SEO local" />
+
+          <AutorFim />
 
           {/* CTA FINAL */}
           <section className="gmn-cta">

@@ -3,6 +3,7 @@ import { Helmet } from 'react-helmet-async';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import Faq from '../components/Faq';
+import { AutorTopo, AutorFim, AUTOR_SCHEMA, PUBLISHER_SCHEMA } from '../components/AutorArtigo';
 
 export default function InsightAutomacaoProcessos() {
   const [activeFaq, setActiveFaq] = useState(null);
@@ -304,19 +305,8 @@ export default function InsightAutomacaoProcessos() {
                 "@type": "WebPage",
                 "@id": "https://onethank.com.br/insights/automacao-de-processos-para-empresas"
               },
-              "author": {
-                "@type": "Organization",
-                "name": "One Thank Digital",
-                "url": "https://onethank.com.br/"
-              },
-              "publisher": {
-                "@type": "Organization",
-                "name": "One Thank Digital",
-                "logo": {
-                  "@type": "ImageObject",
-                  "url": "https://onethank.com.br/logo.svg"
-                }
-              },
+              "author": AUTOR_SCHEMA,
+              "publisher": PUBLISHER_SCHEMA,
               "image": "https://onethank.com.br/hero-automacao-processos.webp"
             },
             {
@@ -387,9 +377,7 @@ export default function InsightAutomacaoProcessos() {
               AUTOMAÇÃO & CRM
             </a>
             <h1 className="insight-h1">Automação de Processos para Empresas: Como Implementar em Qualquer Setor</h1>
-            <div className="insight-meta">
-              Por <span>One Thank Digital</span> • Guia Técnico B2B • Leitura de 10 min
-            </div>
+            <AutorTopo publicado="2026-07-08" atualizado="2026-07-08" minutos={10} />
           </div>
         </header>
 
@@ -561,6 +549,8 @@ export default function InsightAutomacaoProcessos() {
           </section>
 
           <Faq itens={FAQS} bloco />
+
+          <AutorFim />
 
           {/* CTA BOX */}
           <div className="insight-cta-box">

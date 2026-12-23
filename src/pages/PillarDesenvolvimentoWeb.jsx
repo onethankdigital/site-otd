@@ -3,6 +3,7 @@ import { Helmet } from 'react-helmet-async';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import Faq from '../components/Faq';
+import { AutorTopo, AutorFim, AUTOR_SCHEMA, PUBLISHER_SCHEMA } from '../components/AutorArtigo';
 
 export default function PillarDesenvolvimentoWeb() {
   const [openFaq, setOpenFaq] = useState(null);
@@ -45,19 +46,8 @@ export default function PillarDesenvolvimentoWeb() {
       "@type": "Article",
       "headline": "Arquitetura Web & Criação de Sites B2B de Alta Conversão (Guia Prático)",
       "description": "O manual definitivo de Core Web Vitals, estrutura AEO para Inteligências Artificiais e design executivo para captação corporativa B2B.",
-      "author": {
-        "@type": "Organization",
-        "name": "One Thank Digital",
-        "url": "https://onethank.com.br/"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "One Thank Digital",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://onethank.com.br/logo.svg"
-        }
-      },
+      "author": AUTOR_SCHEMA,
+      "publisher": PUBLISHER_SCHEMA,
       "datePublished": "2026-07-08",
       "dateModified": "2026-07-08",
       "mainEntityOfPage": "https://onethank.com.br/guia/desenvolvimento-web"
@@ -500,6 +490,7 @@ export default function PillarDesenvolvimentoWeb() {
               <span>Nível: <strong>Avançado / Executivo</strong></span>
               <span>Atualização: <strong>Julho/2026</strong></span>
             </div>
+            <AutorTopo publicado="2026-07-08" atualizado="2026-07-08" />
           </div>
         </section>
 
@@ -632,6 +623,8 @@ export default function PillarDesenvolvimentoWeb() {
           </section>
 
           <Faq itens={FAQS} bloco titulo="O que você ainda pergunta sobre" destaque="criação de sites B2B" />
+
+          <AutorFim />
 
           {/* CTA FINAL */}
           <section className="web-cta">

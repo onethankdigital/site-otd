@@ -23,15 +23,15 @@ Ao fim de cada etapa: `npm run build` + checagem de links e JSON-LD (script `lin
 - [x] FAQPage com as 7 perguntas novas
 
 ## Etapa 3: autor e data nos artigos
-- [ ] Componente de autor (topo e fim) + JSON-LD Article com author Person
-- [ ] Aplicar nos artigos de /insights/ e nos 4 guias; padronizar "Robson Sant Ana"
+- [x] Componente de autor (topo e fim) + JSON-LD Article com author Person
+- [x] Aplicar nos artigos de /insights/ e nos 4 guias; padronizar "Robson Sant Ana"
 
 ## Etapa 4: páginas serviço + cidade
 - [ ] 4 páginas, rotas em App.jsx + registry.js + vite.config.js (sitemap/prerender) + EXPECTED_SITEMAP_URLS
 - [ ] Links de entrada: página do serviço, /atendimento/<cidade>/, rodapé
 
 ## Ponto de parada
-- Feito: Etapa 1 publicada. Etapa 2 commitada localmente (5bcbf3f), sem push; prévia em localhost:4173.
-- Decisões do Robson (23/12): /contato/ criada; URLs atuais dos serviços (/servicos/...); automação em Santo André = /servicos/automacao-digital/santo-andre/; 11 sites ativos; nome "Robson Sant Ana" (sem apóstrofo); LinkedIn = https://br.linkedin.com/company/one-thank-digital; MoreLuz no lugar da Costa Lima na home; Ciclos no lugar da Silvia Salles.
-- Também local, sem push: responsável da MoreLuz (Lais Moreira) no portfólio (f179a46).
-- Próximo passo: aprovação da Etapa 2 pelo Robson, publicar, depois Etapa 3.
+- Feito: Etapas 1 e 2 publicadas (23/12), com frase do rodapé unificada ("Não é falta de cliente. É falta de estrutura."). Etapa 3 commitada localmente, sem push.
+- Etapa 3: datas reais tiradas do git (1ª aparição do texto / última mudança do texto; agendados = publishDate). Campos dataPublicacao/dataAtualizacao em blogPosts.js; lastmod real dos artigos no sitemap (postbuild.js).
+- Decisões do Robson (23/12): /contato/ criada; URLs atuais dos serviços (/servicos/...); automação em Santo André = /servicos/automacao-digital/santo-andre/; 11 sites ativos; nome "Robson Sant Ana" (sem apóstrofo); LinkedIn = https://br.linkedin.com/company/one-thank-digital; MoreLuz no lugar da Costa Lima na home.
+- Próximo passo: aprovação da Etapa 3 pelo Robson, publicar, depois Etapa 4 (4 páginas serviço+cidade).

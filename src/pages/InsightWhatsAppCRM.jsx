@@ -3,6 +3,7 @@ import { Helmet } from 'react-helmet-async';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import Faq from '../components/Faq';
+import { AutorTopo, AutorFim, AUTOR_SCHEMA, PUBLISHER_SCHEMA } from '../components/AutorArtigo';
 
 export default function InsightWhatsAppCRM() {
   const [activeFaq, setActiveFaq] = useState(null);
@@ -335,19 +336,8 @@ export default function InsightWhatsAppCRM() {
                 "@type": "WebPage",
                 "@id": "https://onethank.com.br/insights/como-organizar-leads-whatsapp-no-crm"
               },
-              "author": {
-                "@type": "Organization",
-                "name": "One Thank Digital",
-                "url": "https://onethank.com.br/"
-              },
-              "publisher": {
-                "@type": "Organization",
-                "name": "One Thank Digital",
-                "logo": {
-                  "@type": "ImageObject",
-                  "url": "https://onethank.com.br/logo.svg"
-                }
-              }
+              "author": AUTOR_SCHEMA,
+              "publisher": PUBLISHER_SCHEMA
             },
             {
               "@context": "https://schema.org",
@@ -417,9 +407,7 @@ export default function InsightWhatsAppCRM() {
               Cluster B2B // Automação & CRM
             </a>
             <h1 className="insight-h1">Como Organizar os Leads do WhatsApp no CRM de Forma Automática</h1>
-            <div className="insight-meta">
-              Por <span>One Thank Digital</span> • Leitura de 4 min • Estratégia B2B
-            </div>
+            <AutorTopo publicado="2026-07-06" atualizado="2026-07-06" minutos={4} />
           </div>
         </header>
 
@@ -523,6 +511,8 @@ export default function InsightWhatsAppCRM() {
           </section>
 
           <Faq itens={FAQS} bloco />
+
+          <AutorFim />
 
           {/* CTA BOX */}
           <div className="insight-cta-box">

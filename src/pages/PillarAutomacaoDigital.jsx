@@ -3,6 +3,7 @@ import { Helmet } from 'react-helmet-async';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import Faq from '../components/Faq';
+import { AutorTopo, AutorFim, AUTOR_SCHEMA, PUBLISHER_SCHEMA } from '../components/AutorArtigo';
 
 export default function PillarAutomacaoDigital() {
   useEffect(() => {
@@ -407,19 +408,8 @@ export default function PillarAutomacaoDigital() {
                 "@type": "WebPage",
                 "@id": "https://onethank.com.br/guia/automacao-digital"
               },
-              "author": {
-                "@type": "Organization",
-                "name": "One Thank Digital",
-                "url": "https://onethank.com.br/"
-              },
-              "publisher": {
-                "@type": "Organization",
-                "name": "One Thank Digital",
-                "logo": {
-                  "@type": "ImageObject",
-                  "url": "https://onethank.com.br/logo.svg"
-                }
-              }
+              "author": AUTOR_SCHEMA,
+              "publisher": PUBLISHER_SCHEMA
             },
             {
               "@context": "https://schema.org",
@@ -505,9 +495,7 @@ export default function PillarAutomacaoDigital() {
               <span className="pillar-breadcrumb-current">Automação Digital</span>
             </nav>
             <h1 className="pillar-h1">Automação Digital para Empresas B2B: O Guia Completo</h1>
-            <div className="pillar-meta">
-              Por <span>One Thank Digital</span> • Guia Técnico B2B • Leitura de 20 min
-            </div>
+            <AutorTopo publicado="2026-07-07" atualizado="2026-07-07" minutos={20} />
           </div>
         </header>
 
@@ -990,6 +978,8 @@ export default function PillarAutomacaoDigital() {
             </p>
 
             <Faq itens={FAQS} bloco titulo="O que você ainda pergunta sobre" destaque="automação digital" />
+
+            <AutorFim />
 
             {/* TRIADA OTD */}
             <div className="pillar-callout">

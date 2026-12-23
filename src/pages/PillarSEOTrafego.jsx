@@ -3,6 +3,7 @@ import { Helmet } from 'react-helmet-async';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import Faq from '../components/Faq';
+import { AutorTopo, AutorFim, AUTOR_SCHEMA, PUBLISHER_SCHEMA } from '../components/AutorArtigo';
 
 export default function PillarSEOTrafego() {
   const [openFaq, setOpenFaq] = useState(null);
@@ -45,19 +46,8 @@ export default function PillarSEOTrafego() {
       "@type": "Article",
       "headline": "Posicionamento Orgânico no Google e Estratégias de SEO B2B (Guia Prático)",
       "description": "O manual técnico de SEO B2B para conquistar palavras-chave transacionais, construir autoridade semântica e integrar tráfego orgânico a campanhas pagas.",
-      "author": {
-        "@type": "Organization",
-        "name": "One Thank Digital",
-        "url": "https://onethank.com.br/"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "One Thank Digital",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://onethank.com.br/logo.svg"
-        }
-      },
+      "author": AUTOR_SCHEMA,
+      "publisher": PUBLISHER_SCHEMA,
       "datePublished": "2026-07-08",
       "dateModified": "2026-07-08",
       "mainEntityOfPage": "https://onethank.com.br/guia/seo-trafego-organico"
@@ -500,6 +490,7 @@ export default function PillarSEOTrafego() {
               <span>Nível: <strong>Avançado / Executivo</strong></span>
               <span>Atualização: <strong>Julho/2026</strong></span>
             </div>
+            <AutorTopo publicado="2026-07-08" atualizado="2026-07-08" />
           </div>
         </section>
 
@@ -628,6 +619,8 @@ export default function PillarSEOTrafego() {
           </section>
 
           <Faq itens={FAQS} bloco titulo="O que você ainda pergunta sobre" destaque="SEO orgânico" />
+
+          <AutorFim />
 
           {/* CTA FINAL */}
           <section className="seo-cta">

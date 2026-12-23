@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { getPostBySlug, getPublishedPosts, tituloSeo } from "../data/blogPosts";
 import { Helmet } from "react-helmet-async";
 import Faq from '../components/Faq';
+import { AutorTopo, AutorFim, AUTOR_SCHEMA, PUBLISHER_SCHEMA } from '../components/AutorArtigo';
 
 const CAT_COLORS = {
   GMN: "#D42B2B",
@@ -54,6 +55,10 @@ export default function BlogPostPage() {
     ? getPublishedPosts().filter((p) => p.categoria === post.categoria && p.slug !== post.slug).slice(0, 3)
     : [];
 
+  const publicado = post ? (post.dataPublicacao || post.publishDate || "2026-07-08") : "";
+  const atualizado = post ? (post.dataAtualizacao || publicado) : "";
+  const minutos = post?.meta?.match(/(\d+) min/)?.[1];
+
   // Gerar Schemas JSON-LD automáticos para o Satélite
   const schemas = post
     ? [
@@ -62,25 +67,14 @@ export default function BlogPostPage() {
           "@type": "Article",
           headline: post.titulo,
           description: post.lead,
-          datePublished: `${post.dataPublicacao || "2026-07-08"}T08:00:00-03:00`,
-          dateModified: `${post.dataAtualizacao || post.dataPublicacao || "2026-07-08"}T08:00:00-03:00`,
+          datePublished: `${publicado}T08:00:00-03:00`,
+          dateModified: `${atualizado}T08:00:00-03:00`,
           mainEntityOfPage: {
             "@type": "WebPage",
             "@id": `https://onethank.com.br/insights/${post.slug}`,
           },
-          author: {
-            "@type": "Organization",
-            name: "One Thank Digital",
-            url: "https://onethank.com.br",
-          },
-          publisher: {
-            "@type": "Organization",
-            name: "One Thank Digital",
-            logo: {
-              "@type": "ImageObject",
-              url: "https://onethank.com.br/logo.svg",
-            },
-          },
+          author: AUTOR_SCHEMA,
+          publisher: PUBLISHER_SCHEMA,
           image: `https://onethank.com.br${post.imagem}`,
         },
         ...(post.faq && post.faq.length > 0
@@ -265,6 +259,7 @@ export default function BlogPostPage() {
       letter-spacing: 0.5px;
     }
 
+    .article-body .autor-fim { color: #1a1a1a; }
     /* BODY */
     .article-body {
       max-width: 780px;
@@ -597,7 +592,7 @@ export default function BlogPostPage() {
               {post.categoria}
             </div>
             <h1 className="article-title">{post.titulo}</h1>
-            <div className="article-meta">{post.meta}</div>
+            <AutorTopo publicado={publicado} atualizado={atualizado} minutos={minutos} />
           </div>
         </div>
 
@@ -646,6 +641,8 @@ export default function BlogPostPage() {
           {post.faq && post.faq.length > 0 && (
             <Faq itens={post.faq.map((i) => ({ q: i.pergunta, a: i.resposta }))} bloco />
           )}
+
+          <AutorFim />
 
           {/* CONTINUE NO TEMA: serviço do pilar + artigos da mesma categoria */}
           {(servicosDoTema.length > 0 || artigosDoTema.length > 0) && (

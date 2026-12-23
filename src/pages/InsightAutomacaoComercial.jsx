@@ -3,6 +3,7 @@ import { Helmet } from 'react-helmet-async';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import Faq from '../components/Faq';
+import { AutorTopo, AutorFim, AUTOR_SCHEMA, PUBLISHER_SCHEMA } from '../components/AutorArtigo';
 
 export default function InsightAutomacaoComercial() {
   const [activeFaq, setActiveFaq] = useState(null);
@@ -335,19 +336,8 @@ export default function InsightAutomacaoComercial() {
                 "@type": "WebPage",
                 "@id": "https://onethank.com.br/insights/automacao-comercial-o-que-e"
               },
-              "author": {
-                "@type": "Organization",
-                "name": "One Thank Digital",
-                "url": "https://onethank.com.br"
-              },
-              "publisher": {
-                "@type": "Organization",
-                "name": "One Thank Digital",
-                "logo": {
-                  "@type": "ImageObject",
-                  "url": "https://onethank.com.br/logo.svg"
-                }
-              },
+              "author": AUTOR_SCHEMA,
+              "publisher": PUBLISHER_SCHEMA,
               "image": "https://onethank.com.br/hero-automacao-comercial.webp"
             },
             {
@@ -452,9 +442,7 @@ export default function InsightAutomacaoComercial() {
               AUTOMAÇÃO & CRM
             </a>
             <h1 className="insight-h1">Automação Comercial: O Que É, O Que Não É e Como Implementar</h1>
-            <div className="insight-meta">
-              Por <span>One Thank Digital</span> • Guia Técnico B2B • Leitura de 10 min
-            </div>
+            <AutorTopo publicado="2026-07-08" atualizado="2026-07-08" minutos={10} />
           </div>
         </header>
 
@@ -593,6 +581,8 @@ export default function InsightAutomacaoComercial() {
           </section>
 
           <Faq itens={FAQS} bloco />
+
+          <AutorFim />
 
           <div className="insight-cta-box">
             <div className="insight-cta-title">QUER SABER COMO ESTÁ A ESTRUTURA DIGITAL DA SUA EMPRESA HOJE?</div>

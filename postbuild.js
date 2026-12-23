@@ -153,7 +153,11 @@ if (fs.existsSync(distDir)) {
 
           // Rewrite the block with the normalized loc
           const normalizedBlock = block.replace(/<loc>.*?<\/loc>/, `<loc>${finalLoc}</loc>`);
-          seen.set(normalizedKey, normalizedBlock);
+          // Artigo: lastmod = data real de atualização do texto (ou de publicação), não a do build
+          const post = blogPosts.find((p) => finalLoc.endsWith(`/insights/${p.slug}/`));
+          const dataReal = post && (post.dataAtualizacao || post.dataPublicacao || post.publishDate);
+          const blocoFinal = dataReal ? normalizedBlock.replace(/<lastmod>.*?<\/lastmod>/, `<lastmod>${dataReal}</lastmod>`) : normalizedBlock;
+          seen.set(normalizedKey, blocoFinal);
         }
       }
     }
