@@ -1,4 +1,5 @@
-# Textos (llms.txt, robots.txt) com acentuação correta
+# Acentuação correta: declara UTF-8 no cabeçalho (llms.txt, robots.txt e páginas)
+AddDefaultCharset UTF-8
 AddCharset utf-8 .txt
 
 # Redirecionamentos 301 legados e de alias (devem vir antes do ErrorDocument e mod_rewrite)
