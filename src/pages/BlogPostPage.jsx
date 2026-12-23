@@ -704,7 +704,7 @@ export default function BlogPostPage() {
             />
           </a>
           <div style={{ fontSize: "14px", color: "#ffffff", fontWeight: 500, letterSpacing: "0.5px" }}>
-            Somos Presença. Somos Comunicação. Somos Estrutura.
+            Não é falta de cliente. É falta de estrutura.
           </div>
         </div>
 

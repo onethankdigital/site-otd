@@ -172,10 +172,10 @@ export default function Footer({ onOpenQuiz, onOpenPilares, onOpenHistoria }) {
               <a href="/" onClick={(e) => { e.preventDefault(); navigateTo('/'); }}><img src="/logo.svg" alt="One Thank Digital" /></a>
               <div className="fb-tag">Presença digital estruturada.</div>
             </div>
-            <div className="fb-stmt" aria-label="Somos Presença. Somos Comunicação. Somos Estrutura.">
-              SOMOS PRESENÇA.<br />
-              SOMOS COMUNICAÇÃO.<br />
-              <span className="stmt-red">SOMOS ESTRUTURA.</span>
+            <div className="fb-stmt" aria-label="Não é falta de cliente. É falta de estrutura.">
+              NÃO É FALTA<br />
+              DE CLIENTE.<br />
+              <span className="stmt-red">É FALTA DE ESTRUTURA.</span>
             </div>
           </div>
 
