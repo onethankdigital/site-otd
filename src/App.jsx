@@ -4,6 +4,7 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Navbar from './components/Navbar';
 import HomeConteudo from './components/HomeConteudo';
 import Footer from './components/Footer';
+import Depoimentos from './components/Depoimentos';
 import CookieBanner from './components/CookieBanner';
 import WhatsAppButton from './components/WhatsAppButton';
 
@@ -487,6 +488,7 @@ function App() {
       />
       <main className="w-full flex flex-col">
           <HomeConteudo onOpenQuiz={handleOpenQuiz} onOpenPilares={handleOpenPilares} onOpenHistoria={handleOpenHistoria} />
+          <Depoimentos />
       </main>
         <Footer 
           onOpenQuiz={handleOpenQuiz} 

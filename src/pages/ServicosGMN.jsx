@@ -3,6 +3,7 @@ import { Helmet } from 'react-helmet-async';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import CidadesDoServico from '../components/CidadesDoServico';
+import Depoimentos from '../components/Depoimentos';
 import Faq from '../components/Faq';
 import { HTML_ANTES, HTML_DEPOIS, CSS } from './servicoGMN/conteudo';
 import iniciarPaginaGMN from './servicoGMN/iniciar';
@@ -73,6 +74,7 @@ export default function ServicosGMN() {
         <Faq itens={FAQS} />
         <div ref={depois} dangerouslySetInnerHTML={{ __html: HTML_DEPOIS }} />
       </main>
+      <Depoimentos />
       <CidadesDoServico base="/servicos/google-meu-negocio/" />
       <Footer onOpenQuiz={ir('/diagnostico/')} onOpenPilares={ir('/pilares/')} onOpenHistoria={ir('/historia/')} />
     </>

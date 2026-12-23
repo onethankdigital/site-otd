@@ -1,7 +1,8 @@
 import React, { useState, useEffect } from 'react';
 import { Helmet } from 'react-helmet-async';
-import { Lupa, ComoFunciona, SimuladorIA, SimuladorEstrutura, Jornada, Prova, Investimento, FaqLinks, CtaFinal, PaginaServico } from '../components/servico2/blocos';
+import { Lupa, ComoFunciona, SimuladorIA, SimuladorEstrutura, Jornada, Prova, Investimento, FaqLinks, CtaFinal, PaginaServico } from '../components/servico2/blocos';
 import CidadesDoServico from '../components/CidadesDoServico';
+import Depoimentos from '../components/Depoimentos';
 
 // Perguntas validadas nas sugestões de busca do Google Brasil em 23/11/2026, na ordem de quem está mais perto de contratar
 const FAQS = [
@@ -312,6 +313,7 @@ export default function ServicosSEO() {
           texto="Responda 20 perguntas em 3 minutos e receba o resultado por pilar, incluindo SEO e busca por IA."
           barra="Sua empresa aparece no Google?"
         />
+        <Depoimentos />
         <CidadesDoServico base="/servicos/seo-trafego-organico/" />
     </PaginaServico>
   );

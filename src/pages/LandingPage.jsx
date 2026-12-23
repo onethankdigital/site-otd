@@ -4,6 +4,7 @@ import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import { segmentos, cidades, servicosCidade, linkPublicado } from '../data/landings';
 import Faq from '../components/Faq';
+import Depoimentos from '../components/Depoimentos';
 
 // Foto de fundo do topo (fundo) e imagem de compartilhamento (og) das páginas de serviço + cidade
 const IMAGEM_SERVICO = {
@@ -689,6 +690,8 @@ export default function LandingPage({ landing }) {
             <a href="/cases/" className="lp-btn">VER PORTFÓLIO E CASES REAIS ↗</a>
           </div>
         </section>
+
+        <Depoimentos />
 
         <Faq itens={landing.faqs} />
 
