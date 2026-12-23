@@ -83,18 +83,6 @@ const CASES = [
     color: "#0d2137",
   },
   {
-    id: 8,
-    name: "Silvia Salles",
-    responsible: "Silvia Salles",
-    segment: "Psicanalista e Terapeuta",
-    sector: "Saúde",
-    url: "https://silviasalles.com.br",
-    domain: "silviasalles.com.br",
-    pilar: "Website",
-    status: "ativo",
-    color: "#1a0d2e",
-  },
-  {
     id: 9,
     name: "Ciclos da Prosperidade",
     responsible: "Robson Sant Ana",
