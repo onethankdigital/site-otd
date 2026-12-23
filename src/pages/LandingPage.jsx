@@ -112,11 +112,12 @@ export default function LandingPage({ landing }) {
           max-width: 600px;
         }
         /* Imagem como fundo do topo: escurecida onde fica o texto */
+        /* Celular: a foto aparece clara em cima e escurece até o texto */
         .lp-header-fundo {
+          padding-top: 270px;
           background:
-            linear-gradient(180deg, rgba(5,5,5,0) 70%, #050505 100%),
-            linear-gradient(rgba(5,5,5,0.82), rgba(5,5,5,0.82)),
-            var(--fundo) center / cover no-repeat;
+            linear-gradient(180deg, rgba(5,5,5,0.05) 0, rgba(5,5,5,0.4) 150px, #050505 255px),
+            var(--fundo) center top / auto 300px no-repeat #050505;
         }
         @media (min-width: 1024px) {
           .lp-header-fundo {
