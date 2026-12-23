@@ -289,7 +289,11 @@ Todo link inserido no corpo de artigos DEVE estar encapsulado em `<strong>`:
 
 ### 9.6 CTA Final de Diagnóstico
 
-Todos os artigos finalizam convidando para o **Diagnóstico Digital Gratuito** em `/diagnostico` ou `/quiz`.
+Todo artigo termina com a caixa de chamada assim (regra de 23/12/2026):
+- **Botão principal:** leva à **página do serviço do tema** do artigo (ver tabela da seção 8). Em `BlogPostPage` ele sai sozinho da categoria, pelo campo `botao` de `SERVICOS_POR_CATEGORIA`; categoria nova precisa ganhar o seu `botao` ali.
+- **Opção secundária:** convite para o **Diagnóstico Digital Gratuito** (`/diagnostico`), logo abaixo do botão.
+- Artigos gerais da OTD (categoria `OTD`, sem serviço único) mantêm o diagnóstico como botão principal.
+- O texto da caixa (`cta`/`ctaSub`) deve combinar com o serviço, não só com o diagnóstico.
 
 ---
 

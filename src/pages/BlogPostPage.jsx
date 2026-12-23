@@ -12,13 +12,14 @@ const CAT_COLORS = {
   OTD: "#D42B2B",
 };
 
-// Página de serviço de cada categoria: fecha o ciclo artigo → serviço do mesmo pilar
+// Página de serviço de cada categoria: fecha o ciclo artigo → serviço do mesmo pilar.
+// O primeiro item (com `botao`) é o botão principal do fim do artigo; o diagnóstico fica como opção secundária.
 const SERVICOS_POR_CATEGORIA = {
-  GMN: [{ href: "/servicos/google-meu-negocio/", texto: "Google Meu Negócio para empresas do Grande ABC" }],
-  Website: [{ href: "/servicos/criacao-de-sites/", texto: "Criação de sites profissionais para empresas B2B" }],
-  SEO: [{ href: "/servicos/seo-trafego-organico/", texto: "SEO e tráfego orgânico para empresas do ABC" }],
+  GMN: [{ href: "/servicos/google-meu-negocio/", texto: "Google Meu Negócio para empresas do Grande ABC", botao: "Ver como colocamos o seu perfil no mapa →" }],
+  Website: [{ href: "/servicos/criacao-de-sites/", texto: "Criação de sites profissionais para empresas B2B", botao: "Ver como criamos o seu site →" }],
+  SEO: [{ href: "/servicos/seo-trafego-organico/", texto: "SEO e tráfego orgânico para empresas do ABC", botao: "Ver como colocamos a sua empresa no Google →" }],
   "Automação": [
-    { href: "/servicos/automacao-digital/", texto: "Automação de processos e CRM" },
+    { href: "/servicos/automacao-digital/", texto: "Automação de processos e CRM", botao: "Ver como automatizamos o seu atendimento →" },
     { href: "/onehub/", texto: "OneHub: WhatsApp oficial com IA e CRM" },
   ],
 };
@@ -470,6 +471,21 @@ export default function BlogPostPage() {
       transform: translateY(-2px);
       box-shadow: 0 8px 24px rgba(212,43,43,0.3);
     }
+    .cta-alt {
+      display: block;
+      margin: 18px auto 0;
+      background: none;
+      border: none;
+      padding: 8px;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 14px;
+      color: #444;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      cursor: pointer;
+    }
+    .cta-alt:hover { color: #D42B2B; }
+    .cta-alt:focus-visible, .cta-btn:focus-visible { outline: 2px solid #D42B2B; outline-offset: 3px; }
 
     /* FOOTER */
     .article-footer {
@@ -660,9 +676,20 @@ export default function BlogPostPage() {
               post.ctaSub !== "Faça o diagnóstico gratuito." && (
                 <p className="cta-sub">{post.ctaSub}</p>
               )}
-            <button className="cta-btn" onClick={goQuiz}>
-              FAZER O DIAGNÓSTICO GRATUITO →
-            </button>
+            {servicosDoTema[0]?.botao ? (
+              <>
+                <a className="cta-btn" href={servicosDoTema[0].href}>
+                  {servicosDoTema[0].botao}
+                </a>
+                <button type="button" className="cta-alt" onClick={goQuiz}>
+                  Ou faça o diagnóstico gratuito (3 minutos)
+                </button>
+              </>
+            ) : (
+              <button className="cta-btn" onClick={goQuiz}>
+                FAZER O DIAGNÓSTICO GRATUITO →
+              </button>
+            )}
           </div>
 
         </div>
