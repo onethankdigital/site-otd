@@ -6,16 +6,6 @@ export default function iniciarHome(acoes = {}) {
   const _on = (alvo, ev, f) => { alvo.addEventListener(ev, f, ev === 'click' ? undefined : { passive: true }); _ouvintes.push([alvo, ev, f]); };
   const _io = (o) => { _obs.push(o); return o; };
 
-(function(){
-  var itens=[].slice.call(document.querySelectorAll('#posic .mv')),blocoB=document.getElementById('blocoB'),
-      sec=document.getElementById('posic'),enche=document.getElementById('enche'),trilho=document.getElementById('trilho');
-  if(!('IntersectionObserver' in window)){itens.forEach(function(e){e.classList.add('ativo')});blocoB.classList.add('ativo-b');return}
-  var io=_io(new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('ativo');if(blocoB.contains(e.target))blocoB.classList.add('ativo-b')}})},{rootMargin:'0px 0px -22% 0px',threshold:.2}));
-  itens.forEach(function(e){io.observe(e)});
-  function prog(){var r=sec.getBoundingClientRect(),t=r.height-innerHeight,p=t>0?Math.min(1,Math.max(0,-r.top/t)):0;enche.style.height=(p*trilho.clientHeight)+'px'}
-  _on(window,'scroll',prog,{passive:true});_on(window,'resize',prog);prog();
-})();
-
 
 (function(){
   var stops=[].slice.call(document.querySelectorAll('.stop')),fio=document.getElementById('fio'),lista=document.getElementById('paradas');

@@ -1,38 +1,38 @@
-// Perguntas frequentes da home. Usadas no componente Protocol e no Schema FAQPage da home (App.jsx).
+// Perguntas frequentes da home (home-textos.md, 23/12/2026). Usadas no componente Protocol e no Schema FAQPage da home (App.jsx).
 export const faqHome = [
   {
     id: '01',
-    title: 'Por que meu concorrente aparece antes de mim mesmo sendo menor?',
-    desc: 'Porque tamanho não define posição. Estrutura define. Seu concorrente tem o perfil local otimizado, site integrado e presença consistente nas plataformas. O Google não premia quem é melhor. Premia quem está mais estruturado.',
+    title: 'Por que meu concorrente aparece antes de mim, mesmo sendo menor?',
+    desc: 'Porque o Google não premia tamanho. Ele olha relevância, distância e reputação: perfil completo, avaliações recentes e atividade. Empresa menor e estruturada passa na frente de empresa maior e abandonada no mapa.',
   },
   {
     id: '02',
     title: 'Preciso de site se já tenho Instagram e WhatsApp?',
-    desc: 'Instagram e WhatsApp são canais. Site é território. Canais pertencem às plataformas. Se o algoritmo mudar, você perde alcance. Se a conta cair, você some. Seu site é o único ativo digital que é 100% seu. Sempre.',
+    desc: 'Instagram é vitrine alugada: o alcance é do algoritmo. O site é seu, aparece no Google e é a fonte que as IAs consultam para indicar sua empresa. Sem site, você depende de rede social para ser encontrado.',
   },
   {
     id: '03',
-    title: 'Por que meu site não aparece no Google mesmo estando no ar?',
-    desc: 'Estar no ar não é o mesmo que estar estruturado. Site sem SEO é como uma loja sem placa numa rua sem saída. Existe. Mas ninguém encontra. Aparecer no Google não é sorte. É estrutura técnica e comunicação certa.',
+    title: 'Por que meu site não aparece no Google, mesmo estando no ar?',
+    desc: 'Estar no ar não é estar estruturado. Velocidade, conteúdo por serviço e cidade e configuração de busca decidem. É comum o problema ser técnico, não o design.',
   },
   {
     id: '04',
-    title: 'Vale mais anúncio pago ou SEO orgânico para minha empresa?',
-    desc: 'Anúncio para de aparecer quando você para de pagar. SEO continua trabalhando quando você está dormindo. A resposta certa é: os dois juntos. Um acelera. O outro sustenta. Estrutura certa usa os dois no momento certo.',
+    title: 'Vale mais anúncio pago ou SEO?',
+    desc: 'Anúncio traz cliente hoje e some quando para de pagar. SEO demora mais — primeiros sinais em 60 a 90 dias — e continua. Para empresa local, a base orgânica vem primeiro; anúncio acelera depois.',
   },
   {
     id: '05',
-    title: 'Automação deixa o atendimento frio e impessoal?',
-    desc: 'Frio é não responder. Frio é deixar o cliente esperando enquanto você não está disponível. Automação não substitui o humano. Garante que ninguém fique sem resposta às 23h de uma sexta. Quem automatiza direito atende melhor. Não pior.',
+    title: 'Automação deixa o atendimento frio?',
+    desc: 'Não, se tiver limite. A IA responde o básico na hora, agenda e registra. Orientação, preço e negociação continuam com gente. Frio é deixar o cliente sem resposta até segunda-feira.',
   },
   {
     id: '06',
-    title: 'Quantos leads perco por não responder rápido no WhatsApp?',
-    desc: 'Quanto mais rápida a resposta, maior a chance de o cliente continuar a conversa com você e não procurar outro. Seu lead não espera: ele abre o próximo resultado e contrata quem respondeu primeiro. Um agente de IA responde na hora, inclusive à noite e nos fins de semana.',
+    title: 'Quantos clientes perco por responder devagar no WhatsApp?',
+    desc: 'Quem chama fora do horário e não recebe resposta chama o próximo da lista. Na prática: a mensagem das 21h de sexta, respondida na segunda, já fechou com outro.',
   },
   {
     id: '07',
-    title: 'Como a inteligência artificial entra na estrutura da minha empresa?',
-    desc: 'Em três frentes. No atendimento, com agentes de IA que respondem e qualificam no WhatsApp a qualquer hora. Na visibilidade, preparando seu site para ser citado pelo ChatGPT e pelo Gemini, não só pelo Google. E na entrega, com sites e sistemas desenvolvidos com IA em semanas, não meses. Tudo testado antes na nossa própria operação.',
+    title: 'Vocês garantem primeiro lugar no Google?',
+    desc: 'Não. Ninguém honesto garante. O que a gente garante é estrutura: perfil completo, rotina de avaliações sem comprar nem filtrar, site rápido e conteúdo certo. É isso que coloca você para disputar as primeiras posições.',
   },
 ];
