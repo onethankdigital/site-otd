@@ -24,7 +24,7 @@ Ao fim de cada etapa: `npm run build` + checagem de links e JSON-LD (script `lin
 
 ## Etapa 3: autor e data nos artigos
 - [ ] Componente de autor (topo e fim) + JSON-LD Article com author Person
-- [ ] Aplicar nos artigos de /insights/ e nos 4 guias; padronizar "Robson Sant'Ana"
+- [ ] Aplicar nos artigos de /insights/ e nos 4 guias; padronizar "Robson Sant Ana"
 
 ## Etapa 4: páginas serviço + cidade
 - [ ] 4 páginas, rotas em App.jsx + registry.js + vite.config.js (sitemap/prerender) + EXPECTED_SITEMAP_URLS
