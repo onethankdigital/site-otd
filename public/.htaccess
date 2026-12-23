@@ -1,3 +1,6 @@
+# Textos (llms.txt, robots.txt) com acentuação correta
+AddCharset utf-8 .txt
+
 # Redirecionamentos 301 legados e de alias (devem vir antes do ErrorDocument e mod_rewrite)
 RedirectMatch 301 ^/blog/?$ /insights/
 RedirectMatch 301 ^/blog/([a-zA-Z0-9\-]+)/?$ /insights/$1/
