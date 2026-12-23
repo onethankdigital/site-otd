@@ -7,6 +7,7 @@ const CASES = [
   {
     id: 16,
     name: "MoreLuz Terapia",
+    responsible: "Lais Moreira",
     segment: "Saúde mental corporativa e terapia",
     sector: "Saúde",
     url: "https://moreluzterapia.com.br/",
