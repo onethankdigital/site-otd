@@ -14,7 +14,7 @@ Ao fim de cada etapa: `npm run build` + checagem de links e JSON-LD (script `lin
 - [x] /contato/ criada (ContatoPage.jsx), no sitemap e no rodapé (antes era mailto)
 - [x] llms.txt já é UTF-8; faltava o cabeçalho: `AddCharset utf-8 .txt` no `.htaccess`
 - [x] `<link rel="sitemap">` duplicado: o vite-plugin-sitemap já injeta um; removido o do `index.html`
-- [ ] Aprovação do Robson e push
+- [x] Aprovado e publicado em 23/12 (mais MoreLuz no portfólio e na home, nome Robson Sant Ana na home, AddDefaultCharset UTF-8)
 
 ## Etapa 2: nova home
 - [ ] Decisões pendentes (ver Ponto de parada)
@@ -31,6 +31,7 @@ Ao fim de cada etapa: `npm run build` + checagem de links e JSON-LD (script `lin
 - [ ] Links de entrada: página do serviço, /atendimento/<cidade>/, rodapé
 
 ## Ponto de parada
-- Feito: Etapa 1 completa, commit local, sem push. Aguardando aprovação do Robson para publicar e seguir.
+- Feito: Etapa 1 publicada. Portfólio agora tem 11 sites ativos (MoreLuz entrou).
+- Pendente: confirmar com o Robson se o bloco Quem cuida diz 10 ou 11 sites ativos.
 - Decisões do Robson (23/12): criar /contato/; manter URLs atuais dos serviços (/servicos/...); automação em Santo André = /servicos/automacao-digital/santo-andre/; usar "10 sites ativos"; nome padronizado "Robson Sant Ana" (sem apóstrofo); LinkedIn = https://br.linkedin.com/company/one-thank-digital.
 - Próximo passo: Etapa 2 (nova home) quando ele aprovar.
