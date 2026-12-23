@@ -500,7 +500,6 @@ export default function PillarGoogleMeuNegocio() {
             <div className="gmn-meta">
               <span>Leitura: <strong>22 minutos</strong></span>
               <span>Nível: <strong>Intermediário / Executivo</strong></span>
-              <span>Atualização: <strong>Outubro/2026</strong></span>
             </div>
             <AutorTopo publicado="2026-07-08" atualizado="2026-10-22" />
           </div>

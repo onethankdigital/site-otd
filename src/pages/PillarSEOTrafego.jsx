@@ -488,7 +488,6 @@ export default function PillarSEOTrafego() {
             <div className="seo-meta">
               <span>Leitura: <strong>21 minutos</strong></span>
               <span>Nível: <strong>Avançado / Executivo</strong></span>
-              <span>Atualização: <strong>Julho/2026</strong></span>
             </div>
             <AutorTopo publicado="2026-07-08" atualizado="2026-07-08" />
           </div>
