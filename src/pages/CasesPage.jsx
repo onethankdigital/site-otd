@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import { Helmet } from "react-helmet-async";
 
-const SECTORS = ["Todos", "Jurídico", "Financeiro", "Saúde", "E-commerce", "Esporte", "Website"];
+const SECTORS = ["Todos", "Jurídico", "Contábil", "Financeiro", "Saúde", "E-commerce", "Esporte", "Website"];
 
 const CASES = [
   {
@@ -12,6 +12,7 @@ const CASES = [
     sector: "Jurídico",
     url: "http://costalimaepaiva.com.br",
     domain: "costalimaepaiva.com.br",
+    print: "/img/cases/costalimaepaiva.com.br.webp",
     pilar: "Website",
     status: "ativo",
     color: "#1a1a2e",
@@ -24,6 +25,7 @@ const CASES = [
     sector: "Jurídico",
     url: "https://drlevysilva.com.br",
     domain: "drlevysilva.com.br",
+    print: "/img/cases/drlevysilva.com.br.webp",
     pilar: "Website",
     status: "ativo",
     color: "#1a1a2e",
@@ -36,6 +38,7 @@ const CASES = [
     sector: "Jurídico",
     url: "http://maceassessoria.com.br",
     domain: "maceassessoria.com.br",
+    print: "/img/cases/maceassessoria.com.br.webp",
     pilar: "Website",
     status: "desenvolvimento",
     color: "#1a1a2e",
@@ -45,9 +48,10 @@ const CASES = [
     name: "Contabil Resta",
     responsible: "Helton Costa",
     segment: "Escritório de Contabilidade",
-    sector: "Financeiro",
+    sector: "Contábil",
     url: "http://contabilresta.com.br",
     domain: "contabilresta.com.br",
+    print: "/img/cases/contabilresta.com.br.webp",
     pilar: "Website",
     status: "ativo",
     color: "#0d2137",
@@ -60,6 +64,7 @@ const CASES = [
     sector: "Financeiro",
     url: "https://lqlsolucoes.com.br",
     domain: "lqlsolucoes.com.br",
+    print: "/img/cases/lqlsolucoes.com.br.webp",
     pilar: "Website",
     status: "ativo",
     color: "#0d2137",
@@ -72,6 +77,7 @@ const CASES = [
     sector: "Financeiro",
     url: "https://lqlconsignados.com.br",
     domain: "lqlconsignados.com.br",
+    print: "/img/cases/lqlconsignados.com.br.webp",
     pilar: "Website",
     status: "ativo",
     color: "#0d2137",
@@ -96,6 +102,7 @@ const CASES = [
     sector: "Saúde",
     url: "http://ciclosdaprosperidade.com.br",
     domain: "ciclosdaprosperidade.com.br",
+    print: "/img/cases/ciclosdaprosperidade.com.br.webp",
     pilar: "Website",
     status: "ativo",
     color: "#1a0d2e",
@@ -108,6 +115,7 @@ const CASES = [
     sector: "E-commerce",
     url: "http://theadyla.com",
     domain: "theadyla.com",
+    print: "/img/cases/theadyla.com.webp",
     pilar: "Website",
     status: "ativo",
     color: "#0d1f0d",
@@ -120,6 +128,7 @@ const CASES = [
     sector: "E-commerce",
     url: "http://italypet.com.br",
     domain: "italypet.com.br",
+    print: "/img/cases/italypet.com.br.webp",
     pilar: "Website",
     status: "ativo",
     color: "#0d1f0d",
@@ -132,6 +141,7 @@ const CASES = [
     sector: "Website",
     url: "http://efedisplays.com.br",
     domain: "efedisplays.com.br",
+    print: "/img/cases/efedisplays.com.br.webp",
     pilar: "Website",
     status: "ativo",
     color: "#0f1a2e",
@@ -156,6 +166,7 @@ const CASES = [
     sector: "Esporte",
     url: "http://aessportsagency.com",
     domain: "aessportsagency.com",
+    print: "/img/cases/aessportsagency.com.webp",
     pilar: "Website",
     status: "ativo",
     color: "#1f1200",
@@ -169,6 +180,7 @@ const UNIQUE_CASES = CASES.filter((c, i, arr) =>
 
 const SECTOR_COLORS = {
   Jurídico: "#1a1a2e",
+  Contábil: "#0d2620",
   Financeiro: "#0d2137",
   Saúde: "#1a0d2e",
   "E-commerce": "#0d1f0d",
@@ -178,6 +190,7 @@ const SECTOR_COLORS = {
 
 const SECTOR_ACCENTS = {
   Jurídico: "#4a6fa5",
+  Contábil: "#16a085",
   Financeiro: "#3a9bd5",
   Saúde: "#9b59b6",
   "E-commerce": "#27ae60",
@@ -193,12 +206,16 @@ function CaseCard({ c }) {
     <div className={`case-card${c.status === "desenvolvimento" ? " dev" : ""}`}>
       {/* Visual placeholder */}
       <div className="case-visual" style={{ background: bg }}>
+        {c.print ? (
+          <img className="case-print" src={c.print} alt={`Página inicial do site ${c.name}`} width="800" height="400" loading="lazy" decoding="async" />
+        ) : (<>
         <div className="case-domain" style={{ color: `${accent}44` }}>
           {c.domain}
         </div>
         <div className="case-sector-bg" style={{ color: `${accent}22` }}>
           {c.sector}
         </div>
+        </>)}
         {c.status === "desenvolvimento" && (
           <div className="dev-badge">Em desenvolvimento</div>
         )}
@@ -380,6 +397,8 @@ export default function Cases() {
       font-family: 'DM Sans', sans-serif; font-weight: 600;
       opacity: 0.85;
     }
+    .case-print { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top; }
+    .case-print ~ .case-visit { background: #fff; box-shadow: 0 4px 14px rgba(0,0,0,.18); }
     .case-sector-bg {
       font-family: 'Bebas Neue', sans-serif;
       font-size: clamp(32px,4vw,52px);
