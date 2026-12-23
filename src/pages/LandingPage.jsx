@@ -5,11 +5,12 @@ import Footer from '../components/Footer';
 import { segmentos, cidades, servicosCidade, linkPublicado } from '../data/landings';
 import Faq from '../components/Faq';
 
+// Foto de fundo do topo (fundo) e imagem de compartilhamento (og) das páginas de serviço + cidade
 const IMAGEM_SERVICO = {
-  'google-meu-negocio': { src: '/servico-google-maps', alt: 'Pino da empresa em destaque no mapa do Google' },
-  'criacao-de-sites': { src: '/servico-website', alt: 'Site profissional aberto em um notebook' },
-  'seo-trafego-organico': { src: '/servico-seo', alt: 'Lupa sobre resultados de busca e gráfico de crescimento' },
-  'automacao-digital': { src: '/servico-automacao-whatsapp', alt: 'Celular com mensagens de clientes no WhatsApp esperando resposta', fundo: '/whatsapp-caos-real.webp' },
+  'google-meu-negocio': { fundo: '/Blog/artigo-01-gmn-google-maps.jpg', x: '28vw', og: '/Blog/artigo-01-gmn-google-maps.jpg' },
+  'criacao-de-sites': { fundo: '/Blog/artigo-03-site-vs-instagram.jpg', og: '/Blog/artigo-03-site-vs-instagram.jpg' },
+  'seo-trafego-organico': { fundo: '/Blog/artigo-04-site-nao-aparece-google.jpg', og: '/Blog/artigo-04-site-nao-aparece-google.jpg' },
+  'automacao-digital': { fundo: '/whatsapp-caos-real.webp', og: '/servico-automacao-whatsapp.png' },
 };
 
 // Página de segmento, de cidade ou de serviço + cidade (dados em src/data/landings.js), no mesmo visual das páginas de serviço
@@ -30,7 +31,7 @@ export default function LandingPage({ landing }) {
   const grupo = { segmento: 'Segmentos', cidade: 'Atendimento', 'servico-cidade': 'Serviços' }[landing.tipo];
   // Imagem do topo das páginas serviço + cidade, pelo serviço da URL (/servicos/<servico>/<cidade>/)
   const heroImg = landing.tipo === 'servico-cidade' ? IMAGEM_SERVICO[landing.path.split('/')[2]] : null;
-  const ogImagem = heroImg ? `${heroImg.src}.png` : landing.contexto ? landing.contexto.imagem : '/og-onethank.png';
+  const ogImagem = heroImg ? heroImg.og : landing.contexto ? landing.contexto.imagem : '/og-onethank.png';
 
   const schema = [
     {
@@ -110,23 +111,6 @@ export default function LandingPage({ landing }) {
           line-height: 1.8;
           max-width: 600px;
         }
-        .lp-header-grid {
-          display: grid;
-          gap: 40px;
-          align-items: center;
-        }
-        .lp-header-img {
-          width: 100%;
-          max-width: 320px;
-          height: auto;
-          justify-self: center;
-          border-radius: 20px;
-          border: 1px solid rgba(255,255,255,0.08);
-        }
-        @media (min-width: 1024px) {
-          .lp-header-grid { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 56px; }
-          .lp-header-img { max-width: 440px; justify-self: end; }
-        }
         /* Imagem como fundo do topo: escurecida onde fica o texto */
         .lp-header-fundo {
           background:
@@ -140,7 +124,7 @@ export default function LandingPage({ landing }) {
             background:
               linear-gradient(180deg, rgba(5,5,5,0) 70%, #050505 100%),
               linear-gradient(90deg, #050505 38%, rgba(5,5,5,0.85) 52%, rgba(5,5,5,0.25) 75%, rgba(5,5,5,0.1) 100%),
-              var(--fundo) 40vw center / auto 100% no-repeat #050505;
+              var(--fundo) var(--fundo-x, 40vw) center / auto 100% no-repeat #050505;
           }
           .lp-header-fundo .lp-h1 { max-width: 620px; }
           .lp-header-fundo .lp-intro { max-width: 520px; }
@@ -589,16 +573,13 @@ export default function LandingPage({ landing }) {
         </Helmet>
 
         {/* HEADER */}
-        <section className={heroImg?.fundo ? 'lp-header lp-header-fundo' : 'lp-header'} style={heroImg?.fundo ? { '--fundo': `url(${heroImg.fundo})` } : undefined}>
-          <div className={heroImg && !heroImg.fundo ? 'lp-container lp-header-grid' : 'lp-container'}>
+        <section className={heroImg ? 'lp-header lp-header-fundo' : 'lp-header'} style={heroImg ? { '--fundo': `url(${heroImg.fundo})`, '--fundo-x': heroImg.x } : undefined}>
+          <div className="lp-container">
             <div>
               <div className="otd-rotulo">{landing.label}</div>
               <h1 className="lp-h1">{landing.h1}</h1>
               <p className="lp-intro">{landing.intro}</p>
             </div>
-            {heroImg && !heroImg.fundo && (
-              <img className="lp-header-img" src={`${heroImg.src}.webp`} alt={heroImg.alt} width="800" height="800" fetchPriority="high" decoding="async" />
-            )}
           </div>
         </section>
 
