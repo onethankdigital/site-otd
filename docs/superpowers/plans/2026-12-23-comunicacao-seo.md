@@ -17,10 +17,10 @@ Ao fim de cada etapa: `npm run build` + checagem de links e JSON-LD (script `lin
 - [x] Aprovado e publicado em 23/12 (mais MoreLuz no portfólio e na home, nome Robson Sant Ana na home, AddDefaultCharset UTF-8)
 
 ## Etapa 2: nova home
-- [ ] Decisões pendentes (ver Ponto de parada)
-- [ ] Aplicar home-textos.md na ordem: hero, jornada, pilares, quem cuida, CTA diagnóstico, FAQ, insights
-- [ ] Remover Posicionamento e O problema; 1 H1; botão único para /diagnostico/
-- [ ] FAQPage com as 7 perguntas novas
+- [x] Decisões tomadas (11 sites ativos)
+- [x] Aplicar home-textos.md na ordem: hero, jornada, pilares, quem cuida, CTA diagnóstico, FAQ, insights
+- [x] Remover Posicionamento e O problema; 1 H1; botão único para /diagnostico/
+- [x] FAQPage com as 7 perguntas novas
 
 ## Etapa 3: autor e data nos artigos
 - [ ] Componente de autor (topo e fim) + JSON-LD Article com author Person
@@ -31,7 +31,7 @@ Ao fim de cada etapa: `npm run build` + checagem de links e JSON-LD (script `lin
 - [ ] Links de entrada: página do serviço, /atendimento/<cidade>/, rodapé
 
 ## Ponto de parada
-- Feito: Etapa 1 publicada. Portfólio agora tem 11 sites ativos (MoreLuz entrou).
-- Pendente: confirmar com o Robson se o bloco Quem cuida diz 10 ou 11 sites ativos.
-- Decisões do Robson (23/12): criar /contato/; manter URLs atuais dos serviços (/servicos/...); automação em Santo André = /servicos/automacao-digital/santo-andre/; usar "10 sites ativos"; nome padronizado "Robson Sant Ana" (sem apóstrofo); LinkedIn = https://br.linkedin.com/company/one-thank-digital.
-- Próximo passo: Etapa 2 (nova home) quando ele aprovar.
+- Feito: Etapa 1 publicada. Etapa 2 commitada localmente (5bcbf3f), sem push; prévia em localhost:4173.
+- Decisões do Robson (23/12): /contato/ criada; URLs atuais dos serviços (/servicos/...); automação em Santo André = /servicos/automacao-digital/santo-andre/; 11 sites ativos; nome "Robson Sant Ana" (sem apóstrofo); LinkedIn = https://br.linkedin.com/company/one-thank-digital; MoreLuz no lugar da Costa Lima na home; Ciclos no lugar da Silvia Salles.
+- Também local, sem push: responsável da MoreLuz (Lais Moreira) no portfólio (f179a46).
+- Próximo passo: aprovação da Etapa 2 pelo Robson, publicar, depois Etapa 3.
