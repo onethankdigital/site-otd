@@ -2,7 +2,6 @@ import { useLayoutEffect, useRef, useState, useEffect, startTransition } from 'r
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Navbar from './components/Navbar';
-import CustomCursor from './components/CustomCursor';
 import HomeConteudo from './components/HomeConteudo';
 import Footer from './components/Footer';
 import CookieBanner from './components/CookieBanner';
@@ -95,7 +94,6 @@ function App() {
   ) {
     return (
       <div ref={appRef} className="relative w-full bg-background min-h-screen text-primary overflow-x-hidden text-white">
-        <CustomCursor />
         <CookieBanner />
         <div className="noise-overlay"></div>
           <Quiz onClose={handleCloseQuiz} />
@@ -113,7 +111,6 @@ function App() {
   ) {
     return (
       <div ref={appRef} className="relative w-full bg-background min-h-screen text-primary overflow-x-hidden text-white">
-        <CustomCursor />
         <CookieBanner />
         <div className="noise-overlay"></div>
           <Pilares onClose={handleClosePilares} onOpenQuiz={handleOpenQuiz} />
@@ -131,7 +128,6 @@ function App() {
   ) {
     return (
       <div ref={appRef} className="relative w-full bg-background min-h-screen text-primary overflow-x-hidden text-white">
-        <CustomCursor />
         <CookieBanner />
         <div className="noise-overlay"></div>
           <Historia onClose={handleCloseHistoria} onOpenQuiz={handleOpenQuiz} />
@@ -143,7 +139,6 @@ function App() {
   if (currentPath === '/servicos/google-meu-negocio' || currentPath === '/servicos/google-meu-negocio/') {
     return (
       <div ref={appRef} className="relative w-full bg-background min-h-screen text-primary overflow-x-hidden">
-        <CustomCursor />
         <CookieBanner />
         <div className="noise-overlay"></div>
           <ServicosGMN />
@@ -155,7 +150,6 @@ function App() {
   if (currentPath === '/google-meu-negocio' || currentPath === '/google-meu-negocio/') {
     return (
       <div ref={appRef} className="relative w-full bg-background min-h-screen text-primary overflow-x-hidden">
-        <CustomCursor />
         <CookieBanner />
         <div className="noise-overlay"></div>
           <GoogleMeuNegocio />
@@ -174,7 +168,6 @@ function App() {
   ) {
     return (
       <div ref={appRef} className="relative w-full bg-background min-h-screen text-primary overflow-x-hidden">
-        <CustomCursor />
         <CookieBanner />
         <div className="noise-overlay"></div>
           <ServicosSite />
@@ -193,7 +186,6 @@ function App() {
   ) {
     return (
       <div ref={appRef} className="relative w-full bg-background min-h-screen text-primary overflow-x-hidden">
-        <CustomCursor />
         <CookieBanner />
         <div className="noise-overlay"></div>
           <ServicosSEO />
@@ -212,7 +204,6 @@ function App() {
   ) {
     return (
       <div ref={appRef} className="relative w-full bg-background min-h-screen text-primary overflow-x-hidden">
-        <CustomCursor />
         <CookieBanner />
         <div className="noise-overlay"></div>
           <ServicosAutomacao />
@@ -224,7 +215,6 @@ function App() {
   if (currentPath === '/insights' || currentPath === '/insights/') {
     return (
       <div ref={appRef} className="relative w-full bg-background min-h-screen text-primary overflow-x-hidden">
-        <CustomCursor />
         <CookieBanner />
         <div className="noise-overlay"></div>
           <BlogPage />
@@ -242,7 +232,6 @@ function App() {
   if (currentPath.startsWith('/blog/')) {
     return (
       <div ref={appRef} className="relative w-full bg-background min-h-screen text-primary overflow-x-hidden">
-        <CustomCursor />
         <CookieBanner />
         <div className="noise-overlay"></div>
           <BlogPostPage />
@@ -254,7 +243,6 @@ function App() {
   if (currentPath === '/cases' || currentPath === '/cases/') {
     return (
       <div ref={appRef} className="relative w-full bg-background min-h-screen text-primary overflow-x-hidden">
-        <CustomCursor />
         <CookieBanner />
         <div className="noise-overlay"></div>
           <CasesPage />
@@ -266,7 +254,6 @@ function App() {
   if (currentPath === '/contato' || currentPath === '/contato/') {
     return (
       <div ref={appRef} className="relative w-full bg-background min-h-screen text-primary overflow-x-hidden">
-        <CustomCursor />
         <CookieBanner />
         <div className="noise-overlay"></div>
           <ContatoPage />
@@ -278,7 +265,6 @@ function App() {
   if (currentPath === '/privacidade' || currentPath === '/privacidade/') {
     return (
       <div ref={appRef} className="relative w-full bg-background min-h-screen text-primary overflow-x-hidden">
-        <CustomCursor />
         <CookieBanner />
         <div className="noise-overlay"></div>
           <PrivacidadePage />
@@ -290,7 +276,6 @@ function App() {
   if (currentPath === '/termos' || currentPath === '/termos/') {
     return (
       <div ref={appRef} className="relative w-full bg-background min-h-screen text-primary overflow-x-hidden">
-        <CustomCursor />
         <CookieBanner />
         <div className="noise-overlay"></div>
           <TermosPage />
@@ -302,7 +287,6 @@ function App() {
   if (currentPath === '/agencias' || currentPath === '/agencias/') {
     return (
       <div ref={appRef} className="relative w-full bg-background min-h-screen text-primary overflow-x-hidden text-white">
-        <CustomCursor />
         <CookieBanner />
         <div className="noise-overlay"></div>
           <AgenciasPage />
@@ -316,7 +300,6 @@ function App() {
   if (landing) {
     return (
       <div ref={appRef} className="relative w-full bg-background min-h-screen text-primary overflow-x-hidden">
-        <CustomCursor />
         <CookieBanner />
         <div className="noise-overlay"></div>
           <LandingPage landing={landing} />
@@ -339,7 +322,6 @@ function App() {
   if (currentPath === '/onehub' || currentPath === '/onehub/') {
     return (
       <div ref={appRef} className="relative w-full bg-background min-h-screen text-primary overflow-x-hidden">
-        <CustomCursor />
         <CookieBanner />
         <div className="noise-overlay"></div>
           <OneHub />
@@ -354,7 +336,6 @@ function App() {
   ) {
     return (
       <div ref={appRef} className="relative w-full bg-background min-h-screen text-primary overflow-x-hidden">
-        <CustomCursor />
         <CookieBanner />
         <div className="noise-overlay"></div>
           <GuiaListagem />
@@ -369,7 +350,6 @@ function App() {
   ) {
     return (
       <div ref={appRef} className="relative w-full bg-background min-h-screen text-primary overflow-x-hidden">
-        <CustomCursor />
         <CookieBanner />
         <div className="noise-overlay"></div>
           <PillarAutomacaoDigital />
@@ -384,7 +364,6 @@ function App() {
   ) {
     return (
       <div ref={appRef} className="relative w-full bg-background min-h-screen text-primary overflow-x-hidden">
-        <CustomCursor />
         <CookieBanner />
         <div className="noise-overlay"></div>
           <PillarGoogleMeuNegocio />
@@ -399,7 +378,6 @@ function App() {
   ) {
     return (
       <div ref={appRef} className="relative w-full bg-background min-h-screen text-primary overflow-x-hidden">
-        <CustomCursor />
         <CookieBanner />
         <div className="noise-overlay"></div>
           <PillarDesenvolvimentoWeb />
@@ -414,7 +392,6 @@ function App() {
   ) {
     return (
       <div ref={appRef} className="relative w-full bg-background min-h-screen text-primary overflow-x-hidden">
-        <CustomCursor />
         <CookieBanner />
         <div className="noise-overlay"></div>
           <PillarSEOTrafego />
@@ -426,7 +403,6 @@ function App() {
   if (currentPath.startsWith('/insights/categoria/')) {
     return (
       <div ref={appRef} className="relative w-full bg-background min-h-screen text-primary overflow-x-hidden">
-        <CustomCursor />
         <CookieBanner />
         <div className="noise-overlay"></div>
           <CategoriaInsights />
@@ -441,7 +417,6 @@ function App() {
   ) {
     return (
       <div ref={appRef} className="relative w-full bg-background min-h-screen text-primary overflow-x-hidden">
-        <CustomCursor />
         <CookieBanner />
         <div className="noise-overlay"></div>
           <InsightAutomacaoComercial />
@@ -456,7 +431,6 @@ function App() {
   ) {
     return (
       <div ref={appRef} className="relative w-full bg-background min-h-screen text-primary overflow-x-hidden">
-        <CustomCursor />
         <CookieBanner />
         <div className="noise-overlay"></div>
           <InsightAutomacaoProcessos />
@@ -471,7 +445,6 @@ function App() {
   ) {
     return (
       <div ref={appRef} className="relative w-full bg-background min-h-screen text-primary overflow-x-hidden">
-        <CustomCursor />
         <CookieBanner />
         <div className="noise-overlay"></div>
           <InsightWhatsAppCRM />
@@ -483,7 +456,6 @@ function App() {
   if (currentPath.startsWith('/insights/') || currentPath.startsWith('/blog/')) {
     return (
       <div ref={appRef} className="relative w-full bg-background min-h-screen text-primary overflow-x-hidden">
-        <CustomCursor />
         <CookieBanner />
         <div className="noise-overlay"></div>
         <BlogPostPage />
@@ -506,7 +478,6 @@ function App() {
           }))
         })}</script>
       </Helmet>
-      <CustomCursor />
       <CookieBanner />
       <div className="noise-overlay"></div>
       <Navbar
