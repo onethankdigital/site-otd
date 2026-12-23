@@ -161,18 +161,6 @@ const CASES = [
     color: "#0d1f0d",
   },
   {
-    id: 14,
-    name: "Lexior Instituto",
-    responsible: "Marcos Duarte",
-    segment: "Pós-Graduação Jurídica",
-    sector: "Educação",
-    url: "http://lexiorinstituto.com.br",
-    domain: "lexiorinstituto.com.br",
-    pilar: "Website",
-    status: "ativo",
-    color: "#1f0d0d",
-  },
-  {
     id: 15,
     name: "AES Sports Agency",
     responsible: "Edno de Souza",
@@ -189,7 +177,7 @@ const CASES = [
 // Remove duplicates (Lexior appears twice)
 const UNIQUE_CASES = CASES.filter((c, i, arr) =>
   arr.findIndex(x => x.id === c.id) === i
-).filter(c => c.id !== 14); // Remove duplicate Lexior
+);
 
 const SECTOR_COLORS = {
   Jurídico: "#1a1a2e",
