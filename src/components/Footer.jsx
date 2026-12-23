@@ -1,5 +1,5 @@
 import React from 'react';
-import { segmentos, cidades } from '../data/landings';
+import { segmentos, cidades, servicosCidade } from '../data/landings';
 
 export default function Footer({ onOpenQuiz, onOpenPilares, onOpenHistoria }) {
   const styles = `
@@ -37,6 +37,7 @@ export default function Footer({ onOpenQuiz, onOpenPilares, onOpenHistoria }) {
     .soc-item:hover .soc-name { color: #fff; }
 
     .fg-areas { border-top: 1px solid #111; padding-top: clamp(40px,5vw,64px); margin-bottom: clamp(48px,6vw,72px); }
+    @media (min-width: 901px) { .fg-areas { grid-template-columns: repeat(5, 1fr); } }
     .fg-areas .fc-title { margin-bottom: 20px; }
     .fg-areas .flinks { gap: 14px; }
     .fg-areas .flinks a { font-size: clamp(15px, 1.15vw, 18px); color: #888; }
@@ -118,6 +119,7 @@ export default function Footer({ onOpenQuiz, onOpenPilares, onOpenHistoria }) {
       titulo: regiao,
       itens: cidades.filter((c) => c.regiao === regiao),
     })),
+    { titulo: "Serviço na região", itens: servicosCidade.map((l) => ({ ...l, nomeCurto: l.rotuloRodape })) },
   ];
 
   const contentLinks = [

@@ -178,6 +178,7 @@ const CIDADES = [
     },
     links: [
       { href: "/servicos/criacao-de-sites/", texto: "CRIAÇÃO DE SITES" },
+      { href: "/servicos/criacao-de-sites/sao-bernardo-do-campo/", texto: "CRIAÇÃO DE SITES EM SÃO BERNARDO" },
       { href: "/servicos/google-meu-negocio/", texto: "GOOGLE MEU NEGÓCIO" },
       { href: "/servicos/seo-trafego-organico/", texto: "SEO E TRÁFEGO ORGÂNICO" },
       { href: "/servicos/automacao-digital/", texto: "AUTOMAÇÃO E CRM" }
@@ -225,6 +226,7 @@ const CIDADES = [
     },
     links: [
       { href: "/servicos/google-meu-negocio/", texto: "GOOGLE MEU NEGÓCIO" },
+      { href: "/servicos/google-meu-negocio/sao-caetano-do-sul/", texto: "GOOGLE MEU NEGÓCIO EM SÃO CAETANO" },
       { href: "/servicos/criacao-de-sites/", texto: "CRIAÇÃO DE SITES" },
       { href: "/onehub/", texto: "WHATSAPP OFICIAL COM IA" },
       { href: "/insights/empresa-nao-aparece-google-maps/", texto: "EMPRESA NÃO APARECE NO MAPS?" }
@@ -476,9 +478,138 @@ const CIDADES = [
   }
 ];
 
-export const landings = [...SEGMENTOS, ...CIDADES];
+// Páginas de serviço + cidade (paginas-servico-cidade.md, 23/12/2026). Texto próprio de cada cidade.
+const SERVICOS_CIDADE = [
+  {
+    path: "/servicos/google-meu-negocio/santo-andre/",
+    tipo: "servico-cidade",
+    nomeCurto: "Google Meu Negócio em Santo André",
+    rotuloRodape: "Google Meu Negócio em Santo André",
+    titulo: "Google Meu Negócio em Santo André | Apareça no Mapa — One Thank Digital",
+    descricao: "Seu concorrente aparece no Maps em Santo André e você não? Perfil completo, bem avaliado e ativo para estar entre os 3 primeiros quando o cliente decide. Diagnóstico gratuito.",
+    label: "Google Meu Negócio · Santo André",
+    h1: "Google Meu Negócio em Santo André: apareça quando procuram o seu serviço",
+    intro: "Quando alguém no Centro, no Campestre ou na Vila Assunção procura \"contador em Santo André\" ou \"clínica perto de mim\", o Google mostra três empresas no mapa. Só três. Se a sua não está ali, o cliente nem sabe que você existe — e chama o concorrente, mesmo ele sendo menor ou pior que você.",
+    secoes: [
+      { titulo: "Por que seu concorrente aparece e você não", texto: "O Google escolhe os três do mapa por relevância, distância e reputação. Distância você não controla. Os outros dois, sim: categoria certa, serviços cadastrados, horário atualizado, fotos reais, avaliações recentes respondidas e dados iguais no site e no perfil. Perfil abandonado perde para perfil vivo, toda semana." },
+      { titulo: "O que a gente faz no seu perfil", texto: "Categorias, serviços e descrição completos; endereço e pino conferidos; rotina de pedidos de avaliação sem comprar nem filtrar cliente; resposta a todas as avaliações; publicação semanal no perfil; relatório mensal com ligações, rotas e cliques. Sem promessa de primeiro lugar — ninguém honesto garante isso. O que a gente garante é estrutura e rotina." },
+      { titulo: "Para quem é em Santo André", texto: "Escritórios de contabilidade e advocacia, clínicas, prestadores e empresas locais que dependem de busca \"serviço + cidade\". A One Thank Digital fica na Rua Monte Casseros, 281, Centro — atendimento online ou presencial, você fala com quem executa." },
+      { titulo: "Prazo honesto", texto: "Primeiros resultados entre 4 e 8 semanas de rotina consistente. Avaliação e atividade são sinais que o Google lê com o tempo, não da noite para o dia." }
+    ],
+    links: [
+      { href: "/servicos/google-meu-negocio/", texto: "GOOGLE MEU NEGÓCIO" },
+      { href: "/guia/google-meu-negocio/", texto: "GUIA DE GOOGLE MEU NEGÓCIO" },
+      { href: "/contato/", texto: "CONTATO EM SANTO ANDRÉ" }
+    ],
+    faqs: [
+      { q: "Vocês garantem o primeiro lugar no mapa?", a: "Não. O Google decide por relevância, distância e reputação. A gente estrutura o perfil para competir entre os três primeiros, sem comprar avaliação." },
+      { q: "Já tenho perfil, preciso disso?", a: "Ter perfil não é estar visível. O diagnóstico compara o seu perfil com os 3 primeiros do mapa na sua busca e mostra onde está o vazamento." },
+      { q: "Quanto tempo leva para aparecer?", a: "Primeiros sinais entre 4 e 8 semanas, com rotina de avaliações e publicações." }
+    ],
+    ctaTexto: "Descubra onde seu perfil <em>está vazando cliente.</em>",
+    ctaSub: "Diagnóstico gratuito: 20 perguntas, 3 minutos.",
+    servicoNome: "Google Meu Negócio em Santo André",
+    cidade: "Santo André"
+  },
+  {
+    path: "/servicos/criacao-de-sites/sao-bernardo-do-campo/",
+    tipo: "servico-cidade",
+    nomeCurto: "Criação de sites em São Bernardo",
+    rotuloRodape: "Sites em São Bernardo do Campo",
+    titulo: "Criação de Sites em São Bernardo do Campo | Site que Vende — One Thank Digital",
+    descricao: "Site profissional em São Bernardo que o cliente entende em 5 segundos e o Google em 1: velocidade acima de 90, WhatsApp, celular revisado e busca desde o primeiro dia.",
+    label: "Criação de sites · São Bernardo do Campo",
+    h1: "Criação de sites em São Bernardo do Campo: um site que trabalha por você",
+    intro: "São Bernardo tem indústria, escritório e clínica disputando o mesmo cliente no celular. Se o seu site demora para abrir, a pessoa volta para o Google e clica no concorrente. Site bonito que não abre rápido e não diz o que você faz em 5 segundos é vitrine com a porta trancada.",
+    secoes: [
+      { titulo: "O teste de 5 segundos", texto: "Abra o seu site pelo celular, no 4G, e conte: em 5 segundos dá para entender o que você faz, para quem e como falar com você? Se não dá, o problema não é divulgação. É estrutura." },
+      { titulo: "O que sai pronto", texto: "Site institucional em 3 semanas: domínio, segurança e hospedagem configurados; botão de WhatsApp e formulário; versão celular revisada; nota de velocidade acima de 90 no teste do Google; Search Console configurado; organizado para Google e para as IAs desde o primeiro dia, com revisão humana do que a IA gera." },
+      { titulo: "Prova em casa primeiro", texto: "O site da própria One Thank Digital tem PageSpeed 97 no celular e SEO 100, medido em 23/11/2026. São 11 sites ativos entregues para jurídico, financeiro, saúde e outros segmentos do ABC. A gente testa em casa antes de vender para você." },
+      { titulo: "Para quem é em São Bernardo", texto: "Indústrias e fornecedores da região do ABC, escritórios contábeis e de advocacia, clínicas e prestadores B2B que precisam ser encontrados, escolhidos e atendidos — não só \"ter um site\"." }
+    ],
+    links: [
+      { href: "/servicos/criacao-de-sites/", texto: "CRIAÇÃO DE SITES" },
+      { href: "/atendimento/sao-bernardo-do-campo/", texto: "ATENDIMENTO EM SÃO BERNARDO" },
+      { href: "/cases/", texto: "PORTFÓLIO" }
+    ],
+    faqs: [
+      { q: "Em quanto tempo o site fica pronto?", a: "Institucional em 3 semanas; com blog ou área de membros, até 6 semanas." },
+      { q: "O site já vem pronto para o Google?", a: "Sim: estrutura de busca, velocidade e Search Console desde o primeiro dia. Posicionamento consistente é trabalho de SEO, com sinais em 60–90 dias." },
+      { q: "Preciso de site se já tenho Instagram e WhatsApp?", a: "Instagram é vitrine alugada; site é o endereço que o Google e a IA citam e que você controla." }
+    ],
+    ctaTexto: "Não sabe se o seu site <em>ajuda ou atrapalha?</em>",
+    ctaSub: "Diagnóstico gratuito: 20 perguntas, 3 minutos.",
+    servicoNome: "Criação de sites em São Bernardo do Campo",
+    cidade: "São Bernardo do Campo"
+  },
+  {
+    path: "/servicos/google-meu-negocio/sao-caetano-do-sul/",
+    tipo: "servico-cidade",
+    nomeCurto: "Google Meu Negócio em São Caetano",
+    rotuloRodape: "Google Meu Negócio em São Caetano",
+    titulo: "Google Meu Negócio em São Caetano do Sul | Os 3 do Mapa — One Thank Digital",
+    descricao: "Em São Caetano, quem aparece nos 3 primeiros do mapa leva o cliente. Perfil completo, avaliações com rotina e publicação semanal, sem comprar avaliação. Diagnóstico gratuito.",
+    label: "Google Meu Negócio · São Caetano do Sul",
+    h1: "Google Meu Negócio em São Caetano do Sul: entre os três que o cliente vê",
+    intro: "São Caetano é pequena, densa e exigente: o cliente compara antes de sair de casa. Na busca \"clínica em São Caetano\" ou \"contador perto de mim\", o mapa mostra três empresas com nota, fotos e horário. Quem está fora dos três disputa o resto — ou nem é visto.",
+    secoes: [
+      { titulo: "Reputação decide em cidade pequena", texto: "Com distância parecida para todo mundo, o que separa é reputação: nota, quantidade e recência das avaliações, e se a empresa responde. Perfil com avaliação nova toda semana e resposta em até 24 horas passa o sinal de empresa viva que o Google premia." },
+      { titulo: "O que a gente faz no seu perfil", texto: "Categorias e serviços um a um, descrição com a linguagem que o cliente busca, fotos reais da fachada e da equipe, horário incluindo feriados, rotina ética de pedidos de avaliação, publicação semanal e relatório mensal de ligações, rotas e cliques." },
+      { titulo: "Para quem é em São Caetano", texto: "Clínicas, escritórios de contabilidade e advocacia, prestadores e comércio de serviço que vive de cliente do bairro e da cidade vizinha. Atendimento online ou presencial a partir de Santo André, a poucos minutos daqui." },
+      { titulo: "Prazo honesto", texto: "Primeiros resultados entre 4 e 8 semanas. Sem comprar avaliação, sem filtrar cliente insatisfeito, sem promessa de primeiro lugar." }
+    ],
+    links: [
+      { href: "/servicos/google-meu-negocio/", texto: "GOOGLE MEU NEGÓCIO" },
+      { href: "/atendimento/sao-caetano-do-sul/", texto: "ATENDIMENTO EM SÃO CAETANO" },
+      { href: "/guia/google-meu-negocio/", texto: "GUIA DE GOOGLE MEU NEGÓCIO" }
+    ],
+    faqs: [
+      { q: "Minha empresa é pequena, consigo competir?", a: "Sim. No mapa, perfil bem cuidado de empresa menor passa na frente de empresa maior com perfil abandonado." },
+      { q: "Vocês respondem as avaliações por mim?", a: "A gente monta a rotina e os modelos; respostas com a sua voz, inclusive para crítica, em até 24 horas úteis." },
+      { q: "Serve para quem atende em domicílio?", a: "Serve: área de atendimento configurada sem expor endereço residencial, conforme a regra do Google." }
+    ],
+    ctaTexto: "Compare seu perfil com <em>os 3 primeiros do mapa em São Caetano.</em>",
+    ctaSub: "Diagnóstico gratuito: 20 perguntas, 3 minutos.",
+    servicoNome: "Google Meu Negócio em São Caetano do Sul",
+    cidade: "São Caetano do Sul"
+  },
+  {
+    path: "/servicos/automacao-digital/santo-andre/",
+    tipo: "servico-cidade",
+    nomeCurto: "Automação no WhatsApp em Santo André",
+    rotuloRodape: "Automação no WhatsApp em Santo André",
+    titulo: "Automação no WhatsApp em Santo André | IA que Responde na Hora — One Thank Digital",
+    descricao: "Seu escritório em Santo André fecha às 18h; o atendimento, não. IA na API oficial da Meta responde, agenda e registra no CRM, com limite claro e gente assumindo quando precisa.",
+    label: "Automação no WhatsApp · Santo André",
+    h1: "Automação no WhatsApp em Santo André: quem responde primeiro, fecha primeiro",
+    intro: "21h de uma sexta em Santo André: \"Vocês atendem sábado?\" Quem responde na hora agenda o cliente. Quem responde na segunda perdeu — e nem sabe que perdeu. A maioria das empresas não perde cliente por preço. Perde por demora.",
+    secoes: [
+      { titulo: "Como funciona", texto: "Agente de IA na API oficial da Meta atende WhatsApp, Instagram, Messenger, e-mail e site: entende o pedido, agenda, registra no CRM com resumo da conversa. De manhã, sua equipe encontra tudo organizado, com cada contato na etapa certa do funil." },
+      { titulo: "Limite claro, sem robô frio", texto: "A IA não dá orientação jurídica, contábil ou médica, não passa preço e não negocia. Quando a conversa precisa de gente, gente assume, com o histórico na tela. Automação aqui é velocidade e organização, não substituir sua equipe." },
+      { titulo: "Para quem é em Santo André", texto: "Advocacia, contabilidade, clínicas e prestadores B2B do Centro ao Campestre que recebem pedido fora do horário e não podem deixar lead esfriar. Implantação em 2 a 4 semanas, com treinamento da equipe. Custo de terceiros explicado antes: a Meta cobra por modelos aprovados, e responder dentro de 24 horas não tem cobrança da Meta." },
+      { titulo: "Quer testar antes?", texto: "O OneHub, nosso CRM com IA que responde em menos de 3 segundos, tem 14 dias assistidos grátis, sem cartão. Dá para sentir a diferença antes de implantar a automação completa." }
+    ],
+    links: [
+      { href: "/servicos/automacao-digital/", texto: "AUTOMAÇÃO E CRM" },
+      { href: "/onehub/", texto: "ONEHUB" },
+      { href: "/guia/automacao-digital/", texto: "GUIA DE AUTOMAÇÃO DIGITAL" }
+    ],
+    faqs: [
+      { q: "Automação deixa o atendimento impessoal?", a: "Não, se tiver limite: a IA resolve o primeiro contato e o agendamento; conversa de verdade continua com a sua equipe." },
+      { q: "Preciso trocar meu número?", a: "Não. O atendimento roda no número oficial da empresa, pela API oficial da Meta." },
+      { q: "Em quanto tempo implanta?", a: "De 2 a 4 semanas, incluindo canais, CRM, agenda e treinamento." }
+    ],
+    ctaTexto: "Descubra quantos leads sua estrutura <em>perde fora do horário.</em>",
+    ctaSub: "Diagnóstico gratuito: 20 perguntas, 3 minutos.",
+    servicoNome: "Automação no WhatsApp em Santo André",
+    cidade: "Santo André"
+  }
+];
+
+export const landings = [...SEGMENTOS, ...CIDADES, ...SERVICOS_CIDADE];
 export const segmentos = SEGMENTOS;
 export const cidades = CIDADES;
+export const servicosCidade = SERVICOS_CIDADE;
 
 export const getLanding = (pathname) => {
   const p = pathname.endsWith("/") ? pathname : pathname + "/";

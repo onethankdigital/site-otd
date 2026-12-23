@@ -27,11 +27,10 @@ Ao fim de cada etapa: `npm run build` + checagem de links e JSON-LD (script `lin
 - [x] Aplicar nos artigos de /insights/ e nos 4 guias; padronizar "Robson Sant Ana"
 
 ## Etapa 4: páginas serviço + cidade
-- [ ] 4 páginas, rotas em App.jsx + registry.js + vite.config.js (sitemap/prerender) + EXPECTED_SITEMAP_URLS
-- [ ] Links de entrada: página do serviço, /atendimento/<cidade>/, rodapé
+- [x] 4 páginas, rotas em App.jsx + registry.js + vite.config.js (sitemap/prerender) + EXPECTED_SITEMAP_URLS
+- [x] Links de entrada: página do serviço, /atendimento/<cidade>/, rodapé
 
 ## Ponto de parada
-- Feito: Etapas 1 e 2 publicadas (23/12), com frase do rodapé unificada ("Não é falta de cliente. É falta de estrutura."). Etapa 3 commitada localmente, sem push.
-- Etapa 3: datas reais tiradas do git (1ª aparição do texto / última mudança do texto; agendados = publishDate). Campos dataPublicacao/dataAtualizacao em blogPosts.js; lastmod real dos artigos no sitemap (postbuild.js).
-- Decisões do Robson (23/12): /contato/ criada; URLs atuais dos serviços (/servicos/...); automação em Santo André = /servicos/automacao-digital/santo-andre/; 11 sites ativos; nome "Robson Sant Ana" (sem apóstrofo); LinkedIn = https://br.linkedin.com/company/one-thank-digital; MoreLuz no lugar da Costa Lima na home.
-- Próximo passo: aprovação da Etapa 3 pelo Robson, publicar, depois Etapa 4 (4 páginas serviço+cidade).
+- Feito: Etapas 1, 2 e 3 publicadas (23/12). Etapa 4 commitada localmente, sem push: 4 páginas serviço+cidade em src/data/landings.js (SERVICOS_CIDADE, tipo servico-cidade, renderizadas por LandingPage com "secoes"); links no rodapé (coluna Serviço na região), nas páginas /atendimento/ de São Bernardo e São Caetano e nas páginas de serviço (CidadesDoServico).
+- Decisões do Robson (23/12): URLs atuais (/servicos/...); automação em Santo André = /servicos/automacao-digital/santo-andre/; 11 sites ativos (o arquivo dizia 12); nome Robson Sant Ana; LinkedIn br.linkedin.com/company/one-thank-digital.
+- Próximo passo: aprovação da Etapa 4 e publicar. Depois: próximas combinações do arquivo (1 a 2 por semana).

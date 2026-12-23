@@ -2,6 +2,7 @@ import React, { useEffect, useRef } from 'react';
 import { Helmet } from 'react-helmet-async';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
+import CidadesDoServico from '../components/CidadesDoServico';
 import { HTML, CSS } from './servicoSite/conteudo';
 import iniciarPaginaSites from './servicoSite/iniciar';
 import FAQS from './servicoSite/faqs';
@@ -67,6 +68,7 @@ export default function ServicosSite() {
       <style>{CSS}</style>
       <Navbar onOpenQuiz={ir('/diagnostico/')} onOpenPilares={ir('/pilares/')} onOpenHistoria={ir('/historia/')} />
       <main className="sitepg" ref={raiz} dangerouslySetInnerHTML={{ __html: HTML }} />
+      <CidadesDoServico base="/servicos/criacao-de-sites/" />
       <Footer onOpenQuiz={ir('/diagnostico/')} onOpenPilares={ir('/pilares/')} onOpenHistoria={ir('/historia/')} />
     </>
   );

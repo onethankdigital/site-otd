@@ -2,10 +2,10 @@ import React, { useState, useEffect } from 'react';
 import { Helmet } from 'react-helmet-async';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
-import { segmentos, cidades, linkPublicado } from '../data/landings';
+import { segmentos, cidades, servicosCidade, linkPublicado } from '../data/landings';
 import Faq from '../components/Faq';
 
-// Página de segmento ou de cidade (dados em src/data/landings.js), no mesmo visual das páginas de serviço
+// Página de segmento, de cidade ou de serviço + cidade (dados em src/data/landings.js), no mesmo visual das páginas de serviço
 export default function LandingPage({ landing }) {
   const [activeFaq, setActiveFaq] = useState(null);
 
@@ -18,8 +18,10 @@ export default function LandingPage({ landing }) {
   };
 
   const url = `https://onethank.com.br${landing.path}`;
-  const vizinhas = (landing.tipo === 'segmento' ? segmentos : cidades).filter(l => l.path !== landing.path);
-  const grupo = landing.tipo === 'segmento' ? 'Segmentos' : 'Atendimento';
+  const lista = { segmento: segmentos, cidade: cidades, 'servico-cidade': servicosCidade }[landing.tipo];
+  const vizinhas = lista.filter(l => l.path !== landing.path);
+  const grupo = { segmento: 'Segmentos', cidade: 'Atendimento', 'servico-cidade': 'Serviços' }[landing.tipo];
+  const ogImagem = landing.contexto ? landing.contexto.imagem : '/og-onethank.png';
 
   const schema = [
     {
@@ -511,6 +513,13 @@ export default function LandingPage({ landing }) {
           .lp-invest-box { padding: 32px 24px; }
         }
         .lp-regras-text a, .lp-showcase-content-text a { color: #E0040B; }
+        .lp-secoes { padding: 40px 0 0; }
+        .lp-secao { display: grid; grid-template-columns: 5fr 7fr; gap: 48px; padding: 48px 0; border-top: 1px solid rgba(255,255,255,0.08); }
+        .lp-secao:first-child { border-top: 0; }
+        .lp-secao h2 { font-family: var(--font-heading, 'Bebas Neue', sans-serif); font-size: clamp(30px, 3vw, 44px); line-height: 1.05; letter-spacing: 1px; color: #fff; }
+        .lp-secao p { font-size: clamp(15px, 1.15vw, 17px); line-height: 1.75; color: rgba(255,255,255,0.8); max-width: 640px; }
+        .lp-cta-sub { color: rgba(255,255,255,0.6); margin: -20px 0 32px; font-size: 15px; }
+        @media (max-width: 768px) { .lp-secao { grid-template-columns: 1fr; gap: 16px; padding: 36px 0; } }
       `}</style>
 
       <Navbar
@@ -527,7 +536,7 @@ export default function LandingPage({ landing }) {
           <meta property="og:description" content={landing.descricao} />
           <meta property="og:type" content="website" />
           <meta property="og:url" content={url} />
-          <meta property="og:image" content={`https://onethank.com.br${landing.contexto.imagem}`} />
+          <meta property="og:image" content={`https://onethank.com.br${ogImagem}`} />
           <meta property="twitter:card" content="summary_large_image" />
           <meta property="twitter:title" content={landing.titulo} />
           <meta property="twitter:description" content={landing.descricao} />
@@ -544,6 +553,21 @@ export default function LandingPage({ landing }) {
           </div>
         </section>
 
+        {landing.secoes ? (
+          <section className="lp-secoes">
+            <div className="lp-container">
+              {landing.secoes.map((sec) => (
+                <div className="lp-secao" key={sec.titulo}>
+                  <h2>{sec.titulo}</h2>
+                  <p>{sec.texto}</p>
+                </div>
+              ))}
+              <div style={{ textAlign: 'center', marginTop: '48px' }}>
+                <a href="/diagnostico/" className="lp-btn">AVALIAR MINHA ESTRUTURA →</a>
+              </div>
+            </div>
+          </section>
+        ) : (<>
         {/* DOR */}
         <section className="lp-dor-section">
           <div className="lp-container">
@@ -594,13 +618,17 @@ export default function LandingPage({ landing }) {
           </div>
         </section>
 
+        </>)}
+
         {/* REGRAS DO SETOR / ATENDIMENTO NA CIDADE */}
         <section className="lp-invest-section">
           <div className="lp-container">
+            {landing.regras && (
             <div className="lp-invest-box">
               <h2 className="lp-invest-title">{landing.regras.titulo}</h2>
               <div className="lp-invest-text lp-regras-text">{landing.regras.texto}</div>
             </div>
+            )}
 
             <div className="lp-other-services">
               <div className="lp-other-services-title">APROFUNDE NO TEMA:</div>
@@ -612,7 +640,7 @@ export default function LandingPage({ landing }) {
             </div>
 
             <div className="lp-other-services">
-              <div className="lp-other-services-title">{landing.tipo === 'segmento' ? 'OUTROS SEGMENTOS:' : 'OUTRAS REGIÕES ATENDIDAS:'}</div>
+              <div className="lp-other-services-title">{{ segmento: 'OUTROS SEGMENTOS:', cidade: 'OUTRAS REGIÕES ATENDIDAS:', 'servico-cidade': 'MAIS SERVIÇOS NA REGIÃO:' }[landing.tipo]}</div>
               <div className="lp-other-services-list">
                 {vizinhas.map(l => (
                   <a key={l.path} href={l.path} className="lp-other-services-btn">{l.nomeCurto.toUpperCase()}</a>
@@ -637,6 +665,7 @@ export default function LandingPage({ landing }) {
         <section className="lp-cta-section">
           <div className="lp-container">
             <div className="lp-cta-text" dangerouslySetInnerHTML={{ __html: landing.ctaTexto }} />
+            {landing.ctaSub && <p className="lp-cta-sub">{landing.ctaSub}</p>}
             <a href="/diagnostico/" className="lp-btn">AVALIAR MINHA ESTRUTURA →</a>
           </div>
         </section>
