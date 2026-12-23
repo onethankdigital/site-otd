@@ -409,6 +409,7 @@ export default function Cases() {
       font-family: 'DM Sans', sans-serif;
     }
     .case-card:hover .case-visit { opacity: 1; }
+    @media (hover: none) { .case-visit { opacity: 1; } }
 
     .case-content { padding: clamp(20px,2.5vw,28px); }
     .case-meta { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
