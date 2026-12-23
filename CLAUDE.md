@@ -107,7 +107,7 @@ Navegação usa `window.history.pushState` + listener de evento `popstate`.
 
 ### 3.4 Distinção Componente vs. Página
 
-- `src/components/` — seções da homepage renderizadas dentro da rota home (`Hero`, `Navbar`, `ServicosCards`, `HorizontalScroll`, `Philosophy`, `Protocol`, `Footer`, `Quiz`, `Pilares`, `Historia`, `CustomCursor`, `CookieBanner`, `WhatsAppButton`, etc.)
+- `src/components/` — seções da homepage renderizadas dentro da rota home (`Hero`, `Navbar`, `ServicosCards`, `HorizontalScroll`, `Philosophy`, `Protocol`, `Footer`, `Quiz`, `Pilares`, `Historia`, `CookieBanner`, `WhatsAppButton`, etc.)
 - `src/pages/` — páginas de rota autônoma
 
 Todos os componentes após `Hero` e todas as páginas são `React.lazy` + `Suspense` para performance.
@@ -161,7 +161,7 @@ Não há CMS. Adicionar um post requer:
 |---|---|---|
 | `font-heading` | Space Grotesk | Títulos, headings — fonte padrão do `<body>` |
 | `font-drama` | DM Serif Display | Títulos dramáticos, hero, chamadas editoriais |
-| `font-mono` | Space Mono | Elementos mono, destaques técnicos, cursor |
+| `font-mono` | Space Mono | Elementos mono, destaques técnicos |
 
 Fontes carregadas via Google Fonts em `index.html`.
 
@@ -173,7 +173,6 @@ Fontes carregadas via Google Fonts em `index.html`.
 | `.magnetic-btn` | Botão com `scale(1.05)` no hover, transição cubic-bezier |
 | `.no-scrollbar` | Remove scrollbar visível (webkit + Firefox) |
 | `.text-clip-reveal` | `clip-path` para animações de reveal de texto com GSAP |
-| `.custom-cursor` | Cursor circular branco 24px, `mix-blend-mode: difference`, expande para 80px no hover. **Desativado automaticamente** em dispositivos touch via `@media (pointer: coarse)` |
 | `.animate-whatsapp-pulse` | Animação de pulsação verde no botão WhatsApp |
 
 > **Nota:** `src/App.css` contém estilos do scaffold padrão do Vite (`.hero`, `.counter`, `#next-steps` etc.) — são legado e **não são usados** pelo site. Pode ser removido com segurança.
@@ -215,11 +214,12 @@ useLayoutEffect(() => {
 
 ## 6. Elementos Globais de UI
 
+> Cursor: o site usa o cursor padrão do sistema. O cursor personalizado (`CustomCursor`) foi removido em 23/12/2026 a pedido do Robson; não recriar.
+
 Estes elementos aparecem em **todas as rotas** — renderizados fora do boundary `Suspense`:
 
 | Elemento | Comportamento |
 |---|---|
-| `CustomCursor` | Cursor circular branco, `mix-blend-mode: difference`, expande a 80px no hover; desativado em touch |
 | `CookieBanner` | Banner de consentimento LGPD |
 | `WhatsAppButton` | Botão flutuante WhatsApp com animação de pulso |
 | `.noise-overlay` | `<div>` com textura SVG, `z-index: 100`, `pointer-events: none` |

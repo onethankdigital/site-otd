@@ -5,6 +5,13 @@ import Footer from '../components/Footer';
 import { segmentos, cidades, servicosCidade, linkPublicado } from '../data/landings';
 import Faq from '../components/Faq';
 
+const IMAGEM_SERVICO = {
+  'google-meu-negocio': { src: '/servico-google-maps', alt: 'Pino da empresa em destaque no mapa do Google' },
+  'criacao-de-sites': { src: '/servico-website', alt: 'Site profissional aberto em um notebook' },
+  'seo-trafego-organico': { src: '/servico-seo', alt: 'Lupa sobre resultados de busca e gráfico de crescimento' },
+  'automacao-digital': { src: '/servico-automacao', alt: 'Atendimento automatizado no WhatsApp integrado ao CRM' },
+};
+
 // Página de segmento, de cidade ou de serviço + cidade (dados em src/data/landings.js), no mesmo visual das páginas de serviço
 export default function LandingPage({ landing }) {
   const [activeFaq, setActiveFaq] = useState(null);
@@ -21,7 +28,9 @@ export default function LandingPage({ landing }) {
   const lista = { segmento: segmentos, cidade: cidades, 'servico-cidade': servicosCidade }[landing.tipo];
   const vizinhas = lista.filter(l => l.path !== landing.path);
   const grupo = { segmento: 'Segmentos', cidade: 'Atendimento', 'servico-cidade': 'Serviços' }[landing.tipo];
-  const ogImagem = landing.contexto ? landing.contexto.imagem : '/og-onethank.png';
+  // Imagem do topo das páginas serviço + cidade, pelo serviço da URL (/servicos/<servico>/<cidade>/)
+  const heroImg = landing.tipo === 'servico-cidade' ? IMAGEM_SERVICO[landing.path.split('/')[2]] : null;
+  const ogImagem = heroImg ? `${heroImg.src}.png` : landing.contexto ? landing.contexto.imagem : '/og-onethank.png';
 
   const schema = [
     {
@@ -100,6 +109,23 @@ export default function LandingPage({ landing }) {
           color: rgba(255,255,255,0.6);
           line-height: 1.8;
           max-width: 600px;
+        }
+        .lp-header-grid {
+          display: grid;
+          gap: 40px;
+          align-items: center;
+        }
+        .lp-header-img {
+          width: 100%;
+          max-width: 320px;
+          height: auto;
+          justify-self: center;
+          border-radius: 20px;
+          border: 1px solid rgba(255,255,255,0.08);
+        }
+        @media (min-width: 1024px) {
+          .lp-header-grid { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 56px; }
+          .lp-header-img { max-width: 440px; justify-self: end; }
         }
 
         /* DOR */
@@ -546,10 +572,15 @@ export default function LandingPage({ landing }) {
 
         {/* HEADER */}
         <section className="lp-header">
-          <div className="lp-container">
-            <div className="otd-rotulo">{landing.label}</div>
-            <h1 className="lp-h1">{landing.h1}</h1>
-            <p className="lp-intro">{landing.intro}</p>
+          <div className={heroImg ? 'lp-container lp-header-grid' : 'lp-container'}>
+            <div>
+              <div className="otd-rotulo">{landing.label}</div>
+              <h1 className="lp-h1">{landing.h1}</h1>
+              <p className="lp-intro">{landing.intro}</p>
+            </div>
+            {heroImg && (
+              <img className="lp-header-img" src={`${heroImg.src}.webp`} alt={heroImg.alt} width="800" height="800" fetchPriority="high" decoding="async" />
+            )}
           </div>
         </section>
 
