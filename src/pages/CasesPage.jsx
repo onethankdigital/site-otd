@@ -5,6 +5,18 @@ const SECTORS = ["Todos", "Jurídico", "Contábil", "Financeiro", "Saúde", "E-c
 
 const CASES = [
   {
+    id: 16,
+    name: "MoreLuz Terapia",
+    segment: "Saúde mental corporativa e terapia",
+    sector: "Saúde",
+    url: "https://moreluzterapia.com.br/",
+    domain: "moreluzterapia.com.br",
+    print: "/img/cases/moreluzterapia.com.br.webp",
+    pilar: "Website",
+    status: "ativo",
+    color: "#1a0d2e",
+  },
+  {
     id: 1,
     name: "Costa Lima & Paiva",
     responsible: "Daniel Lima",
@@ -232,10 +244,12 @@ function CaseCard({ c }) {
         </div>
         <h3 className="case-name">{c.name}</h3>
         <div className="case-segment">{c.segment}</div>
-        <div className="case-resp">
-          <span className="resp-label">Responsável</span>
-          {c.responsible}
-        </div>
+        {c.responsible && (
+          <div className="case-resp">
+            <span className="resp-label">Responsável</span>
+            {c.responsible}
+          </div>
+        )}
       </div>
     </div>
   );
